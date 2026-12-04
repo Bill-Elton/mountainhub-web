@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { withBase } from "@/lib/base";
 
 const LINKS = [
   { label: "Programmes", href: "/programmes" },
@@ -19,7 +20,7 @@ export default function Header({ active = "Home" }: { active?: string }) {
       </div>
       <div className="wrap nav-inner">
         <Link href="/" aria-label="Mountain Hub home">
-          <img src="/images/mh-dark.png" alt="Mountain Hub" className="logo-img" />
+          <img src={withBase("/images/mh-dark.png")} alt="Mountain Hub" className="logo-img" />
         </Link>
         <nav aria-label="Main" className="main-nav">
           {LINKS.map((l) => (

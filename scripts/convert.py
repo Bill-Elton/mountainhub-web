@@ -60,8 +60,20 @@ def style_obj(css):
     return "{{" + ", ".join(f"{json.dumps(k)}: {json.dumps(v)}" for k, v in out.items()) + "}}"
 
 
+def link_internal(h):
+    # internal anchors become next/link so the base path is applied
+    def rep(m):
+        tag = m.group(0)
+        if re.match(r'<a href="/', tag):
+            return "<Link" + tag[2:-4] + "</Link>"
+        return tag
+    return re.sub(r"<a\b[^>]*>.*?</a>", rep, h, flags=re.S)
+
+
 def to_jsx(h):
     h = fix_urls(h)
+    h = link_internal(h)
+    h = re.sub(r'src="(/images/[^"]+)"', r'src={withBase("\1")}', h)
     h = re.sub(r"<!--(.*?)-->", lambda m: "{/*" + m.group(1) + "*/}", h, flags=re.S)
     h = re.sub(r'style="([^"]*)"', lambda m: "style=" + style_obj(m.group(1)), h)
     h = h.replace(' class="', ' className="').replace(' for="', ' htmlFor="')
@@ -106,6 +118,8 @@ for art, (route, scope) in PAGES.items():
     meta_title = "Mountain Hub | Building Cameroon’s digital economy" if route == "" else f"{page_title} | Mountain Hub"
     code = (
         'import type { Metadata } from "next";\n'
+        'import Link from "next/link";\n'
+        'import { withBase } from "@/lib/base";\n'
         'import Header from "@/components/Header";\n'
         'import Footer from "@/components/Footer";\n\n'
         f"export const metadata: Metadata = {{ title: {json.dumps(meta_title)} }};\n\n"
@@ -120,9 +134,12 @@ for art, (route, scope) in PAGES.items():
 # Footer component
 _, _, fbody = extract(SRC / "Footer.dc.html")
 (ROOT / "components" / "Footer.tsx").write_text(
+    'import Link from "next/link";\nimport { withBase } from "@/lib/base";\n\n'
     "export default function Footer() {\n  return (\n"
     + "\n".join("    " + l for l in to_jsx(fbody).splitlines())
     + "\n  );\n}\n"
 )
-(ROOT / "app" / "pages.css").write_text("\n\n".join(all_css) + "\n")
+css_out = "\n\n".join(all_css) + "\n"
+css_out = re.sub(r"url\((/images/[^)]+)\)", lambda m: "url(../public" + m.group(1) + ")", css_out)
+(ROOT / "app" / "pages.css").write_text(css_out)
 print("converted", len(PAGES), "pages")

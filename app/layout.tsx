@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./pages.css";
+import { withBase } from "@/lib/base";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://mountainhub.africa"),
   title: "Mountain Hub | Building Cameroon’s digital economy",
   description:
     "Mountain Hub builds the companies, the skills and the market of Cameroon's digital economy, in all ten regions.",
-  icons: { icon: "/images/mh-favicon.png" },
+  icons: { icon: withBase("/images/mh-favicon.png") },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

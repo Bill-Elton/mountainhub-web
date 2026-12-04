@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { withBase } from "@/lib/base";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -40,7 +42,7 @@ export default function Page() {
         <div style={{"flex": "1 1 340px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "16px"}}>
           <p className="eb" style={{"color": "#C62F00"}}>The story</p>
           <h2 className="h2">Why we exist</h2>
-          <img src="/images/bertoua-2.jpg" alt="Three participants talking in front of a presentation screen at an innovation bootcamp" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block", "marginTop": "12px"}} />
+          <img src={withBase("/images/bertoua-2.jpg")} alt="Three participants talking in front of a presentation screen at an innovation bootcamp" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block", "marginTop": "12px"}} />
         </div>
         <div style={{"flex": "2 1 600px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "22px", "maxWidth": "760px"}}>
           <p style={{"margin": "0", "fontSize": "21px", "lineHeight": "32px"}}>Around 120,000 graduates leave Cameroonian universities each year. Government, the largest single employer, can take about 3 percent. Every other formal employer takes a small fraction more. The rest are left to find their own way.</p>
@@ -79,7 +81,7 @@ export default function Page() {
             <div className="card" style={{"padding": "16px 18px", "gap": "2px"}}><b style={{"color": "#29003C"}}>South</b><span style={{"fontSize": "13px", "color": "#5E5164"}}>Ebolowa</span></div>
             <div className="card" style={{"padding": "16px 18px", "gap": "2px"}}><b style={{"color": "#29003C"}}>South-West</b><span style={{"fontSize": "13px", "color": "#5E5164"}}>Buea</span></div>
           </div>
-          <a href="/programmes#communities" style={{"fontSize": "15px", "fontWeight": "700"}}>See the communities →</a>
+          <Link href="/programmes#communities" style={{"fontSize": "15px", "fontWeight": "700"}}>See the communities →</Link>
         </div>
       </div>
     </section>
@@ -131,11 +133,11 @@ export default function Page() {
           <h2 className="h2">Everyone we work with</h2>
         </div>
         <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(200px, 100%), 1fr))", "gap": "28px 20px"}}>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Development partners</h3><div className="logo"><img src="/images/logo-undp.svg" alt="UNDP" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src="/images/logo-giz.png" alt="GIZ" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Government</h3><div className="logo"><img src="/images/logo-minpostel.png" alt="Ministry of Posts and Telecommunications" style={{"maxHeight": "56px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Corporate and delivery</h3><div className="logo"><img src="/images/logo-mtn.svg" alt="MTN Cameroon" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Ecosystem and network</h3><div className="logo"><img src="/images/logo-aims.png" alt="AIMS Cameroon" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src="/images/logo-enovation.png" alt="Enovation Factory" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src="/images/logo-afrilabs.png" alt="AfriLabs" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Technology</h3><div className="logo"><img src="/images/logo-google.png" alt="Google for Startups" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src="/images/logo-aws.png" alt="AWS" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
+          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Development partners</h3><div className="logo"><img src={withBase("/images/logo-undp.svg")} alt="UNDP" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src={withBase("/images/logo-giz.png")} alt="GIZ" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
+          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Government</h3><div className="logo"><img src={withBase("/images/logo-minpostel.png")} alt="Ministry of Posts and Telecommunications" style={{"maxHeight": "56px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
+          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Corporate and delivery</h3><div className="logo"><img src={withBase("/images/logo-mtn.svg")} alt="MTN Cameroon" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
+          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Ecosystem and network</h3><div className="logo"><img src={withBase("/images/logo-aims.png")} alt="AIMS Cameroon" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src={withBase("/images/logo-enovation.png")} alt="Enovation Factory" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src={withBase("/images/logo-afrilabs.png")} alt="AfriLabs" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
+          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><h3 className="eb" style={{"color": "#5E5164"}}>Technology</h3><div className="logo"><img src={withBase("/images/logo-google.png")} alt="Google for Startups" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div><div className="logo"><img src={withBase("/images/logo-aws.png")} alt="AWS" style={{"maxHeight": "50px", "maxWidth": "100%", "objectFit": "contain", "display": "block"}} /></div></div>
         </div>
       </div>
     </section>
@@ -149,9 +151,9 @@ export default function Page() {
           <p className="p">A look at the community, collaboration and learning that power our work.</p>
         </div>
         <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(300px, 100%), 1fr))", "gap": "14px"}}>
-          <figure style={{"margin": "0", "display": "flex", "flexDirection": "column", "gap": "8px"}}><img src="/images/summit-expo.jpg" alt="Participants talking at an exhibition at the Cameroon International Tech Summit" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block"}} /></figure>
-          <figure style={{"margin": "0", "display": "flex", "flexDirection": "column", "gap": "8px"}}><img src="/images/summit-room.jpg" alt="Participants seated in a meeting room at a technology event" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block"}} /></figure>
-          <figure style={{"margin": "0", "display": "flex", "flexDirection": "column", "gap": "8px"}}><img src="/images/sangmelima.jpg" alt="Young participants at a table during a regional innovation week" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block"}} /></figure>
+          <figure style={{"margin": "0", "display": "flex", "flexDirection": "column", "gap": "8px"}}><img src={withBase("/images/summit-expo.jpg")} alt="Participants talking at an exhibition at the Cameroon International Tech Summit" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block"}} /></figure>
+          <figure style={{"margin": "0", "display": "flex", "flexDirection": "column", "gap": "8px"}}><img src={withBase("/images/summit-room.jpg")} alt="Participants seated in a meeting room at a technology event" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block"}} /></figure>
+          <figure style={{"margin": "0", "display": "flex", "flexDirection": "column", "gap": "8px"}}><img src={withBase("/images/sangmelima.jpg")} alt="Young participants at a table during a regional innovation week" style={{"width": "100%", "height": "300px", "objectFit": "cover", "borderRadius": "8px", "display": "block"}} /></figure>
         </div>
       </div>
     </section>

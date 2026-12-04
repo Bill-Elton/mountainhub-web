@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { withBase } from "@/lib/base";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 
@@ -53,15 +55,15 @@ export default function Page() {
         </div>
         <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(320px, 100%), 1fr))", "gap": "20px"}}>
           <article style={{"background": "#fff", "border": "1px solid #E5E2E7", "borderRadius": "8px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-            <img src="/images/bertoua-3.jpg" alt="Participants at the Bertoua Innovation Bootcamp" style={{"width": "100%", "height": "200px", "objectFit": "cover", "display": "block"}} />
+            <img src={withBase("/images/bertoua-3.jpg")} alt="Participants at the Bertoua Innovation Bootcamp" style={{"width": "100%", "height": "200px", "objectFit": "cover", "display": "block"}} />
             <div style={{"padding": "24px", "display": "flex", "flexDirection": "column", "gap": "10px", "flex": "1"}}><span className="eb" style={{"color": "#C62F00"}}>Market building</span><h3 style={{"margin": "0", "fontSize": "21px", "lineHeight": "28px", "fontWeight": "700", "color": "#29003C"}}>Call for Applications IYBA WE4A</h3><p style={{"margin": "0", "fontSize": "15px", "lineHeight": "23px", "color": "#44384A"}}>Women lead Green Acceleration Program</p><p className="mono" style={{"margin": "auto 0 0", "fontSize": "12px", "color": "#5E5164"}}>2 November 2026 · 1 min read</p></div>
           </article>
           <article style={{"background": "#fff", "border": "1px solid #E5E2E7", "borderRadius": "8px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-            <img src="/images/summit-expo.jpg" alt="Participants in conversation at the Cameroon International Tech Summit" style={{"width": "100%", "height": "200px", "objectFit": "cover", "display": "block"}} />
+            <img src={withBase("/images/summit-expo.jpg")} alt="Participants in conversation at the Cameroon International Tech Summit" style={{"width": "100%", "height": "200px", "objectFit": "cover", "display": "block"}} />
             <div style={{"padding": "24px", "display": "flex", "flexDirection": "column", "gap": "10px", "flex": "1"}}><span className="eb" style={{"color": "#C62F00"}}>Mountain Hub news</span><h3 style={{"margin": "0", "fontSize": "21px", "lineHeight": "28px", "fontWeight": "700", "color": "#29003C"}}>Can Technology Make Driving Safer? How Yango Is Using Data to Tackle Reckless Driving in Cameroon</h3><p style={{"margin": "0", "fontSize": "15px", "lineHeight": "23px", "color": "#44384A"}}>What if technology could tell when a driver is repeatedly driving unsafely before that behaviour becomes a serious incident.</p><p className="mono" style={{"margin": "auto 0 0", "fontSize": "12px", "color": "#5E5164"}}>28 October 2026 · 4 min read</p></div>
           </article>
           <article style={{"background": "#fff", "border": "1px solid #E5E2E7", "borderRadius": "8px", "overflow": "hidden", "display": "flex", "flexDirection": "column"}}>
-            <img src="/images/summit-room.jpg" alt="Participants seated in a meeting room at a technology event" style={{"width": "100%", "height": "200px", "objectFit": "cover", "display": "block"}} />
+            <img src={withBase("/images/summit-room.jpg")} alt="Participants seated in a meeting room at a technology event" style={{"width": "100%", "height": "200px", "objectFit": "cover", "display": "block"}} />
             <div style={{"padding": "24px", "display": "flex", "flexDirection": "column", "gap": "10px", "flex": "1"}}><span className="eb" style={{"color": "#C62F00"}}>Market building</span><h3 style={{"margin": "0", "fontSize": "21px", "lineHeight": "28px", "fontWeight": "700", "color": "#29003C"}}>The Eight Pillars</h3><p style={{"margin": "0", "fontSize": "15px", "lineHeight": "23px", "color": "#44384A"}}>A model of what a working digital economy requires, and a rating of where Cameroon stands on each of its eight structural pillars.</p><p className="mono" style={{"margin": "auto 0 0", "fontSize": "12px", "color": "#5E5164"}}>1 October 2026 · 25 min read</p></div>
           </article>
         </div>
@@ -75,7 +77,7 @@ export default function Page() {
           <p className="eb" style={{"color": "#C62F00"}}>Events</p>
           <h2 style={{"margin": "0", "fontSize": "42px", "lineHeight": "46px", "fontWeight": "800", "letterSpacing": "-.02em", "color": "#29003C"}}>Where we will be</h2>
           <p style={{"margin": "0", "fontSize": "16px", "lineHeight": "26px", "color": "#44384A"}}>Upcoming events first, then what has already happened. Around the 2026 summit, 1,008 innovators trained across all ten regions. The strongest 150 brought to Yaoundé with costs covered, briefed to close deals. All 150 entered the CITS Incubator. Three winners were accompanied to the German African Business Summit in Ghana.</p>
-          <a href="/partner#sponsor" className="btn2" style={{"color": "#29003C", "alignSelf": "flex-start"}}>Sponsor an event</a>
+          <Link href="/partner#sponsor" className="btn2" style={{"color": "#29003C", "alignSelf": "flex-start"}}>Sponsor an event</Link>
         </div>
         <div style={{"flex": "1.6 1 600px", "minWidth": "0", "display": "flex", "flexDirection": "column"}}>
           <div className="ev"><div style={{"display": "flex", "flexDirection": "column", "gap": "6px"}}><span style={{"fontSize": "32px", "lineHeight": "34px", "fontWeight": "800", "color": "#29003C"}}>2028</span><span style={{"fontSize": "12px", "fontWeight": "700", "color": "#fff", "background": "#1F6F8B", "borderRadius": "4px", "padding": "3px 8px", "alignSelf": "flex-start"}}>Upcoming</span></div><div style={{"display": "flex", "flexDirection": "column", "gap": "8px"}}><h3 style={{"margin": "0", "fontSize": "21px", "lineHeight": "28px", "fontWeight": "700", "color": "#29003C"}}>Regional hackathons and innovation bootcamps</h3><p className="mono" style={{"margin": "0", "fontSize": "13px", "color": "#5E5164"}}>1 January 2028</p><p style={{"margin": "0", "fontSize": "15px", "lineHeight": "23px", "color": "#44384A"}}>Ten regional hackathons and ten regional bootcamps, plus a national hackathon for 350 entrepreneurs and a national bootcamp for 150. Each can be sponsored individually.</p><a href="https://citscm.com/" style={{"fontSize": "14px", "fontWeight": "700"}}>Details on citscm.com ↗</a></div></div>

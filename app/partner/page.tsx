@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import Link from "next/link";
+import { withBase } from "@/lib/base";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 

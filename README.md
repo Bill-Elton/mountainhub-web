@@ -12,6 +12,8 @@ npm run build    # static site in out/
 
 ## Deploy
 
+**GitHub Pages (current preview).** `.github/workflows/pages.yml` builds every push and pull request and publishes `main` to `https://<owner>.github.io/<repo>/`. In the repo, set Settings → Pages → Source to **GitHub Actions** once. When moving to mountainhub.africa, remove the `NEXT_PUBLIC_BASE_PATH` line from the workflow and add the custom domain.
+
 `npm run build` produces a fully static site in `out/` (no server needed).
 
 **Cloudflare Pages** (the current domain already sits behind Cloudflare):
