@@ -1,0 +1,63 @@
+/* Mountain Hub brand tokens (from the Mountain Hub design system) */
+:root {
+  --brand-900: #29003c;
+  --brand-700: #422255;
+  --action: #ff4000;
+  --action-ink: #c62f00;
+  --sky-200: #b4daf4;
+  --sky-050: #f4f9fd;
+  --ink: #1b111f;
+  --ink-muted: #5e5164;
+  --hairline: #e5e2e7;
+  --surface-sunk: #f9f8f9;
+  --font-sans: Montserrat, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: var(--font-sans); color: var(--ink); background: #fff; -webkit-font-smoothing: antialiased; }
+img { max-width: 100%; }
+a { color: var(--action-ink); }
+a:hover { color: var(--brand-900); }
+:focus-visible { outline: 3px solid #1f6f8b; outline-offset: 2px; }
+
+/* Shared building blocks used across pages */
+.wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
+.eb { font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin: 0; }
+.mono { font-family: var(--font-mono); }
+.btn { display: inline-flex; align-items: center; background: var(--action); color: #fff; font-size: 19px; font-weight: 700; line-height: 19px; padding: 15px 24px; border-radius: 4px; text-decoration: none; min-height: 48px; }
+.btn:hover { color: #fff; filter: brightness(.95); }
+.btn2 { display: inline-flex; align-items: center; font-size: 15px; font-weight: 700; padding: 13px 20px; border-radius: 4px; text-decoration: none; border: 1.5px solid currentColor; min-height: 46px; }
+.dk a:not(.btn):not(.btn2) { color: #ff7a52; }
+
+.skip { position: absolute; left: -999px; top: 0; background: #fff; padding: 8px 12px; z-index: 10; }
+.skip:focus { left: 8px; }
+
+/* Header */
+.site-header { background: #fff; border-bottom: 1px solid var(--hairline); position: sticky; top: 0; z-index: 5; }
+.utility { background: var(--surface-sunk); border-bottom: 1px solid var(--hairline); }
+.utility-inner { display: flex; justify-content: flex-end; gap: 24px; padding-top: 8px; padding-bottom: 8px; font-size: 13px; font-weight: 700; }
+.utility-inner a { color: var(--brand-900); text-decoration: none; }
+.utility-inner a.lang { color: var(--action-ink); }
+.nav-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding-top: 14px; padding-bottom: 14px; }
+.logo-img { height: 48px; width: auto; display: block; }
+.main-nav { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; font-size: 15px; font-weight: 700; }
+.main-nav a { color: var(--ink); text-decoration: none; padding: 6px 0; border-bottom: 3px solid transparent; }
+.main-nav a.active { color: var(--brand-900); border-bottom-color: var(--action); }
+.main-nav a.nav-cta { display: inline-flex; align-items: center; background: var(--brand-900); color: #fff; font-size: 17px; padding: 13px 20px; border-radius: 4px; border: 0; min-height: 46px; }
+
+details summary { font-size: 18px; line-height: 26px; font-weight: 700; color: var(--brand-900); cursor: pointer; }
+
+/* Phones: inline display sizes from the design scale down here */
+@media (max-width: 700px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  h1 { font-size: 42px !important; line-height: 46px !important; }
+  h2 { font-size: 30px !important; line-height: 36px !important; }
+  .main-nav { gap: 16px; font-size: 14px; }
+  .main-nav a.nav-cta { font-size: 15px; padding: 10px 14px; min-height: 44px; }
+  h2 { flex-shrink: 1 !important; min-width: 0; }
+  footer form { flex: 1 1 100% !important; min-width: 0; }
+  footer > div { padding-left: 20px !important; padding-right: 20px !important; }
+  .hero > .wrap { padding-top: 88px !important; padding-bottom: 80px !important; }
+}
