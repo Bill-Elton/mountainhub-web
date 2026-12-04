@@ -3,6 +3,7 @@ import Link from "next/link";
 import { withBase } from "@/lib/base";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import HeroSlides from "@/components/HeroSlides";
 
 export const metadata: Metadata = { title: "Mountain Hub | Building Cameroon\u2019s digital economy" };
 
@@ -14,6 +15,7 @@ export default function Page() {
     
     {/* Hero */}
     <section className="hero dk" style={{"color": "#fff"}}>
+      <HeroSlides />
       <div className="wrap" style={{"display": "flex", "flexWrap": "wrap", "gap": "56px", "alignItems": "center", "paddingTop": "136px", "paddingBottom": "128px"}}>
         <div style={{"flex": "0 1 760px", "minWidth": "0", "display": "flex", "flexDirection": "column", "gap": "26px"}}>
           <p className="eb" style={{"color": "#FF7A52"}}>Cameroon’s digital economy</p>

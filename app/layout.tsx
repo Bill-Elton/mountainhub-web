@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./pages.css";
+import "./motion.css";
+import Motion from "@/components/Motion";
 import { withBase } from "@/lib/base";
 
 export const metadata: Metadata = {
@@ -25,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <a href="#main" className="skip">Skip to content</a>
         <main id="main">{children}</main>
+        <Motion />
       </body>
     </html>
   );
