@@ -1,4 +1,7 @@
+"use client";
+
 import Link from "next/link";
+import { useEffect, useState } from "react";
 import { withBase } from "@/lib/base";
 
 const LINKS = [
@@ -8,29 +11,44 @@ const LINKS = [
   { label: "About", href: "/about" },
 ];
 
-export default function Header({ active = "Home" }: { active?: string }) {
+// Transparent over the photo hero, turns solid white once the page scrolls.
+export default function Header({ active }: { active?: string }) {
+  const [solid, setSolid] = useState(false);
+  const [open, setOpen] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setSolid(window.scrollY > 24);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
   return (
-    <header className="site-header">
-      <div className="utility">
-        <div className="wrap utility-inner">
-          <Link href="/programmes#open">Apply</Link>
-          <a href="mailto:hq@mountainhub.africa">Contact</a>
-          <a href="#" aria-label="Français" className="lang">FR</a>
-        </div>
-      </div>
-      <div className="wrap nav-inner">
-        <Link href="/" aria-label="Mountain Hub home">
-          <img src={withBase("/images/mh-dark.png")} alt="Mountain Hub" className="logo-img" />
+    <header className={`site-header${solid || open ? " solid" : ""}${open ? " open" : ""}`}>
+      <div className="container">
+        <Link href="/" className="brand" aria-label="Mountain Hub home">
+          <img className="logo-light" src={withBase("/images/mh-light.png")} alt="Mountain Hub" />
+          <img className="logo-dark" src={withBase("/images/mh-dark.png")} alt="" aria-hidden="true" />
         </Link>
-        <nav aria-label="Main" className="main-nav">
+        <nav className="primary" aria-label="Main" id="primary-nav">
           {LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={active === l.label ? "active" : undefined}
-              aria-current={active === l.label ? "page" : undefined}>
+            <Link key={l.href} href={l.href} aria-current={active === l.label ? "page" : undefined}
+              onClick={() => setOpen(false)}>
               {l.label}
             </Link>
           ))}
-          <Link href="/partner" className="nav-cta">Partner with us</Link>
         </nav>
+        <div className="actions">
+          <Link href="/programmes#open" className="pill pill-ghost hide-sm">Apply</Link>
+          <Link href="/partner" className="pill pill-orange">Partner with us</Link>
+          <a href="#" className="lang hide-sm" aria-label="Français">FR</a>
+          <button type="button" className="menu-btn" aria-label={open ? "Close menu" : "Open menu"}
+            aria-expanded={open} aria-controls="primary-nav" onClick={() => setOpen(!open)}>
+            <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+              {open ? <path d="M4 4l10 10M14 4L4 14" /> : <path d="M2 5h14M2 9h14M2 13h14" />}
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
   );

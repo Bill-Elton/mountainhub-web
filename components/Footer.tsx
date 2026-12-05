@@ -3,31 +3,89 @@ import { withBase } from "@/lib/base";
 
 export default function Footer() {
   return (
-    <footer style={{"width": "100%", "fontFamily": "Montserrat,'Helvetica Neue',Arial,sans-serif", "background": "#29003C", "color": "#fff"}}>
-      <div style={{"maxWidth": "1240px", "margin": "0 auto", "padding": "72px 32px 36px", "boxSizing": "border-box", "display": "flex", "flexDirection": "column", "gap": "48px"}}>
-        <div style={{"display": "flex", "flexWrap": "wrap", "gap": "40px", "justifyContent": "space-between", "alignItems": "flex-start", "borderBottom": "1px solid #422255", "paddingBottom": "48px"}}>
-          <div style={{"flex": "1 1 360px", "display": "flex", "flexDirection": "column", "gap": "18px", "maxWidth": "440px"}}>
-            <img src={withBase("/images/mh-light.png")} alt="Mountain Hub" style={{"height": "52px", "width": "auto", "alignSelf": "flex-start"}} />
-            <p style={{"margin": "0", "fontSize": "19px", "lineHeight": "28px", "fontWeight": "700"}}>Building the companies, the skills and the market of Cameroon's digital economy.</p>
+    <footer className="site-footer">
+      <div className="container">
+        <div className="top">
+          <div className="brandcol">
+            <img src={withBase("/images/mh-light.png")} alt="Mountain Hub" />
+            <p className="small" style={{ color: "rgba(255,255,255,.82)", maxWidth: 340 }}>
+              Building the companies, the skills and the market of Cameroon&apos;s digital economy.
+            </p>
+            <a href="mailto:hq@mountainhub.africa" className="pill pill-light">Contact <span className="arrow" aria-hidden="true">→</span></a>
           </div>
-          <form style={{"flex": "0 1 460px", "display": "flex", "flexDirection": "column", "gap": "10px"}}>
-            <p style={{"margin": "0", "fontSize": "17px", "fontWeight": "700"}}>Funding and market insights, monthly.</p>
-            <p style={{"margin": "0", "fontSize": "14px", "lineHeight": "21px", "color": "#B4DAF4"}}>What we are learning about building a digital economy in Cameroon. No more than one email a month.</p>
-            <label htmlFor="fnl" style={{"fontSize": "13px", "fontWeight": "700", "marginTop": "4px"}}>Email address</label>
-            <div style={{"display": "flex", "gap": "8px"}}><input id="fnl" type="email" style={{"flex": "1", "minWidth": "0", "font": "inherit", "fontSize": "15px", "padding": "12px", "border": "1px solid #5E5164", "background": "#422255", "color": "#fff", "borderRadius": "4px"}} /><button type="button" style={{"font": "inherit", "fontSize": "15px", "fontWeight": "700", "background": "#fff", "color": "#29003C", "border": "0", "borderRadius": "4px", "padding": "0 20px", "minHeight": "46px"}}>Subscribe</button></div>
-            <p style={{"margin": "0", "fontSize": "12px", "color": "#B4DAF4"}}>We will not share your address. Unsubscribe in one click.</p>
-          </form>
+          <div className="cols">
+            <div>
+              <h4>Explore</h4>
+              <Link href="/programmes">Programmes</Link>
+              <Link href="/portfolio">Portfolio</Link>
+              <Link href="/insights">Insights</Link>
+              <Link href="/about">About</Link>
+              <Link href="/insights#events">Events</Link>
+            </div>
+            <div>
+              <h4>Work with us</h4>
+              <Link href="/partner">Partner with us</Link>
+              <Link href="/partner#route-talent">Hire our talent</Link>
+              <Link href="/partner#route-sponsor">Sponsor CITS</Link>
+              <Link href="/partner#route-invest">Invest</Link>
+              <Link href="/partner#route-sponsor">Book the space</Link>
+              <a href="#">Become a mentor</a>
+              <Link href="/programmes#open">Apply to a programme</Link>
+            </div>
+            <div>
+              <h4>Our network</h4>
+              <a href="https://startupcameroon.cm/">Startup Cameroon<small>startupcameroon.cm ↗</small></a>
+              <a href="https://citscm.com/">Cameroon International Tech Summit<small>citscm.com ↗</small></a>
+              <a href="https://mocu.digital/">MOCU<small>mocu.digital ↗</small></a>
+              <a href="https://manangels.org/">Manangels<small>manangels.org ↗</small></a>
+            </div>
+            <div>
+              <h4>Organisation</h4>
+              <a href="mailto:hq@mountainhub.africa">Contact</a>
+              <a href="#">How we count</a>
+              <a href="#">Press</a>
+              <a href="#">Careers</a>
+              <a href="#">Privacy</a>
+              <a href="#">Terms</a>
+            </div>
+            <div>
+              <h4>Follow</h4>
+              <a href="https://www.linkedin.com/company/mountainhub">LinkedIn ↗</a>
+              <a href="https://www.facebook.com/mountainhubb">Facebook ↗</a>
+              <a href="https://www.instagram.com/mountainhubb">Instagram ↗</a>
+            </div>
+          </div>
         </div>
-        <div style={{"display": "grid", "gridTemplateColumns": "repeat(auto-fit,minmax(min(170px, 100%), 1fr))", "gap": "32px", "fontSize": "14px", "lineHeight": "20px"}}>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><p style={{"margin": "0 0 4px", "fontSize": "12px", "fontWeight": "700", "letterSpacing": ".12em", "color": "#B4DAF4"}}>EXPLORE</p><Link href="/programmes" style={{"color": "#fff", "textDecoration": "none"}}>Programmes</Link><Link href="/portfolio" style={{"color": "#fff", "textDecoration": "none"}}>Portfolio</Link><Link href="/insights" style={{"color": "#fff", "textDecoration": "none"}}>Insights</Link><Link href="/about" style={{"color": "#fff", "textDecoration": "none"}}>About</Link><Link href="/insights#events" style={{"color": "#fff", "textDecoration": "none"}}>Events</Link></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><p style={{"margin": "0 0 4px", "fontSize": "12px", "fontWeight": "700", "letterSpacing": ".12em", "color": "#B4DAF4"}}>WORK WITH US</p><Link href="/partner" style={{"color": "#fff", "textDecoration": "none"}}>Partner with us</Link><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Hire our talent</a><Link href="/partner#sponsor" style={{"color": "#fff", "textDecoration": "none"}}>Sponsor CITS</Link><Link href="/partner#invest" style={{"color": "#fff", "textDecoration": "none"}}>Invest</Link><Link href="/partner#sponsor" style={{"color": "#fff", "textDecoration": "none"}}>Book the space</Link><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Become a mentor</a><Link href="/programmes#open" style={{"color": "#fff", "textDecoration": "none"}}>Apply to a programme</Link></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><p style={{"margin": "0 0 4px", "fontSize": "12px", "fontWeight": "700", "letterSpacing": ".12em", "color": "#B4DAF4"}}>OUR NETWORK</p><a href="https://startupcameroon.cm/" style={{"color": "#fff", "textDecoration": "none"}}>Startup Cameroon<br /><span style={{"color": "#B4DAF4", "fontSize": "12px"}}>startupcameroon.cm ↗</span></a><a href="https://citscm.com/" style={{"color": "#fff", "textDecoration": "none"}}>Cameroon International Tech Summit<br /><span style={{"color": "#B4DAF4", "fontSize": "12px"}}>citscm.com ↗</span></a><a href="https://mocu.digital/" style={{"color": "#fff", "textDecoration": "none"}}>MOCU<br /><span style={{"color": "#B4DAF4", "fontSize": "12px"}}>mocu.digital ↗</span></a><a href="https://manangels.org/" style={{"color": "#fff", "textDecoration": "none"}}>Manangels<br /><span style={{"color": "#B4DAF4", "fontSize": "12px"}}>manangels.org ↗</span></a></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><p style={{"margin": "0 0 4px", "fontSize": "12px", "fontWeight": "700", "letterSpacing": ".12em", "color": "#B4DAF4"}}>ORGANISATION</p><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Contact</a><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>How we count</a><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Press</a><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Careers</a><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Privacy</a><a href="#" style={{"color": "#fff", "textDecoration": "none"}}>Terms</a></div>
-          <div style={{"display": "flex", "flexDirection": "column", "gap": "10px"}}><p style={{"margin": "0 0 4px", "fontSize": "12px", "fontWeight": "700", "letterSpacing": ".12em", "color": "#B4DAF4"}}>FOLLOW</p><a href="https://www.linkedin.com/company/mountainhub" style={{"color": "#fff", "textDecoration": "none"}}>LinkedIn ↗</a><a href="https://www.facebook.com/mountainhubb" style={{"color": "#fff", "textDecoration": "none"}}>Facebook ↗</a><a href="https://www.instagram.com/mountainhubb" style={{"color": "#fff", "textDecoration": "none"}}>Instagram ↗</a><span style={{"marginTop": "8px", "fontWeight": "700"}}>EN <span style={{"color": "#5E5164"}}>|</span> <a href="#" style={{"color": "#B4DAF4", "textDecoration": "none"}}>FR</a></span></div>
-        </div>
-        <div style={{"display": "flex", "flexWrap": "wrap", "gap": "24px", "justifyContent": "space-between", "borderTop": "1px solid #422255", "paddingTop": "28px", "fontSize": "13px", "lineHeight": "20px", "color": "#B4DAF4"}}>
-          <p style={{"margin": "0", "maxWidth": "720px"}}><b style={{"color": "#fff"}}>Mountain Hub. Buea and Yaoundé, Cameroon.</b><br />PO Box 138, Buea<br />Nouvelle Route Bastos, adjacent to the World Bank office, Enovation Factory, Yaoundé<br />+237 682 37 72 37, telephone and WhatsApp · <a href="mailto:hq@mountainhub.africa" style={{"color": "#fff"}}>hq@mountainhub.africa</a></p>
-          <p style={{"margin": "0", "alignSelf": "flex-end", "fontFamily": "ui-monospace,Menlo,monospace", "fontSize": "12px"}}>Mountain Hub | M042217285152W<br />© 2026 Mountain Hub. All rights reserved.</p>
+
+        <form className="news">
+          <div className="stack" style={{ gap: 8 }}>
+            <h4 style={{ margin: 0, fontSize: 19 }}>Funding and market insights, monthly.</h4>
+            <p className="small" style={{ color: "rgba(255,255,255,.78)" }}>
+              What we are learning about building a digital economy in Cameroon. No more than one email a month.
+            </p>
+          </div>
+          <div className="stack" style={{ gap: 8 }}>
+            <label className="field" htmlFor="footer-email" style={{ color: "#fff" }}>Email address</label>
+            <div className="inline-form field">
+              <input id="footer-email" type="email" autoComplete="email" />
+              <button type="button" className="pill pill-orange">Subscribe</button>
+            </div>
+            <p style={{ fontSize: 12, color: "var(--sky)" }}>We will not share your address. Unsubscribe in one click.</p>
+          </div>
+        </form>
+
+        <div className="bottom">
+          <p>
+            <b style={{ color: "#fff" }}>Mountain Hub. Buea and Yaoundé, Cameroon.</b><br />
+            PO Box 138, Buea<br />
+            Nouvelle Route Bastos, adjacent to the World Bank office, Enovation Factory, Yaoundé<br />
+            +237 682 37 72 37, telephone and WhatsApp · <a href="mailto:hq@mountainhub.africa">hq@mountainhub.africa</a>
+          </p>
+          <p className="mono" style={{ alignSelf: "flex-end", fontSize: 12 }}>
+            EN | <a href="#">FR</a><br />
+            Mountain Hub | M042217285152W<br />
+            © 2026 Mountain Hub. All rights reserved.
+          </p>
         </div>
       </div>
     </footer>
