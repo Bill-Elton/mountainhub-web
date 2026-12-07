@@ -19,7 +19,7 @@ const TEAM = [
   ["Ayuk Etta", "Chief Executive", "Over ten years in fintech and venture building. President of the Cameroon Fintech Association.", "AE", "team-ayuk-etta.jpg"],
   ["Berlinda Esoh", "Chief Operating Officer", "Over eight years in product development operations and product ownership.", "BE", "team-berlinda-esoh.jpg"],
   ["Mirabel Tieseh", "Chief Financial Officer", "Over eight years in finance and accounting.", "MT", "team-mirabel-tieseh.jpg"],
-  ["Martin Elong", "Innovation, Research and Development", "Over ten years.", "ME", "team-martin-elong.jpg"],
+  ["Martin Elonge", "Innovation, Research and Development", "Over ten years.", "ME", "team-martin-elonge.jpg"],
   ["Bill-Elton Ndoh", "User Experience Research", "Over five years.", "BN", "team-bill-elton-ndoh.jpg"],
 ];
 
