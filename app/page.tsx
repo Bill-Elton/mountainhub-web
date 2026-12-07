@@ -4,7 +4,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Tabs from "@/components/Tabs";
 import Quotes from "@/components/Quotes";
-import { Arrow, Hero, Photo, PhotoBand, SectionHead, img } from "@/components/ui";
+import { Hero, Photo, PhotoBand, SectionHead, img } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Mountain Hub | Building Cameroon’s digital economy" };
 
@@ -42,7 +42,7 @@ export default function Home() {
           <p className="lead">Every year Cameroon’s universities produce around 120,000 graduates. Between 2 and 5 percent enter formal employment in their first year. Across the economy, 86.6 percent of all jobs are informal.</p>
           <p className="lead strong">Mountain Hub builds the companies, the skills and the market that absorb the rest.</p>
           <div className="row" style={{ justifyContent: "center" }}>
-            <Link href="/partner" className="pill pill-orange">Partner with us <Arrow /></Link>
+            <Link href="/partner" className="pill pill-orange">Partner with us</Link>
             <Link href="/programmes" className="pill pill-ghost">See our programmes</Link>
           </div>
           <p className="source" style={{ maxWidth: 560 }}>Figures compiled from MINESUP and the National Institute of Statistics of Cameroon (EESI3, 2022). Full sourcing on our <a href="#">methodology page</a>.</p>
@@ -68,7 +68,7 @@ export default function Home() {
                       <h3 className="h-card" style={{ fontSize: 30 }}>Digital market development</h3>
                       <p className="body">Ten innovation communities across ten regions. Regional and national hackathons and bootcamps. startupcameroon.cm, the national directory that maps every player building here. The Cameroon International Tech Summit, where all of them sit in one room.</p>
                       <p className="body">Our work is organised around eight pillars, and we publish that model openly.</p>
-                      <div><Link href="/programmes#ecosystem" className="pill pill-dark">Explore <Arrow /></Link></div>
+                      <div><Link href="/programmes#ecosystem" className="pill pill-dark">Explore</Link></div>
                     </div>
                     <Photo src="digital-market.jpg" className="r-43" />
                   </>),
@@ -79,7 +79,7 @@ export default function Home() {
                       <span className="mono" style={{ color: "var(--orange-ink)", fontWeight: 700 }}>02 /</span>
                       <h3 className="h-card" style={{ fontSize: 30 }}>Venture support and venture building</h3>
                       <p className="body">MHTECH, our venture studio, with a full engineering, product and business team building products and taking them to market. Incubation with AIMS Cameroon. The MTN Startup Studio, the first corporate venture studio in Cameroon. The CITS Incubator.</p>
-                      <div><Link href="/programmes#ventures" className="pill pill-dark">Explore <Arrow /></Link></div>
+                      <div><Link href="/programmes#ventures" className="pill pill-dark">Explore</Link></div>
                     </div>
                     <Photo src="venture.jpg" className="r-43" />
                   </>),
@@ -91,7 +91,7 @@ export default function Home() {
                       <h3 className="h-card" style={{ fontSize: 30 }}>Technology talent acceleration</h3>
                       <p className="body">Universities train people for jobs that do not exist. We retrain graduates from any degree into technology and adjacent roles, in Cameroon or remote.</p>
                       <p className="body">Cameroon is the only African country working natively in French and English, in a timezone convenient to Europe. We are building outsourced delivery capability on that advantage.</p>
-                      <div><Link href="/programmes#talent" className="pill pill-dark">Explore <Arrow /></Link></div>
+                      <div><Link href="/programmes#talent" className="pill pill-dark">Explore</Link></div>
                     </div>
                     <Photo src="talent.jpg" className="r-43" />
                   </>),
@@ -110,7 +110,7 @@ export default function Home() {
               <p className="lead">Mountain Hub was founded in 2020 to build a startup economy in Cameroon that did not yet exist.</p>
               <p className="body">We operate from Buea and Yaoundé, and across the country through a network of hubs and hubspots, in close partnership with Enovation Factory. We are a member of AfriLabs and a delivery partner to UNDP, GIZ and MTN.</p>
               <p className="body">We do not run a coworking space with a logo on the door. We build the structures a market needs in order to produce companies: the capital, the convening, the talent and the companies themselves.</p>
-              <div><Link href="/about" className="pill pill-light">More about Mountain Hub <Arrow /></Link></div>
+              <div><Link href="/about" className="pill pill-light">More about Mountain Hub</Link></div>
             </div>
             <Photo src="home-about.jpg" className="r-tall reveal" alt="Organisers of the Cameroon International Tech Summit together on stage" />
           </div>
@@ -135,13 +135,13 @@ export default function Home() {
               <div className="stat"><span className="fig">10 / 10</span><p><Link href="/programmes#communities">innovation communities, in all ten regions</Link></p></div>
               <div className="stat"><span className="fig">$1m</span><p>raised by 10 portfolio companies over 5 years</p></div>
               <div className="stat"><span className="fig">$1m</span><p>in grant funding delivered with UNDP, GIZ and partners</p></div>
-              <div className="stat"><span className="fig countup">18,000</span><p>participants across two editions of the Cameroon International Tech Summit <a href="https://citscm.com/">citscm.com ↗</a></p></div>
+              <div className="stat"><span className="fig countup">18,000</span><p>participants across two editions of the Cameroon International Tech Summit <a href="https://citscm.com/">citscm.com</a></p></div>
             </div>
             <div className="notes reveal">
               <p><b>1</b> Net additional full-time equivalent roles inside those companies, evidenced against payroll or contract records. A full-time equivalent is 240 days of work. Unpaid interns and volunteers are excluded.</p>
               <p><b>2</b> People we trained who entered paid digital, technology or technology-adjacent work within twelve months of completing a programme, verified against a contract, an offer letter or a platform earnings record. People already working in technology when they joined us are counted separately as upskilled.</p>
               <p>Measured through five-year follow-up with programme alumni, on a sample, with a 75 percent response rate.</p>
-              <div style={{ marginTop: 6 }}><a href="#" className="textlink">How we count <Arrow /></a></div>
+              <div style={{ marginTop: 6 }}><a href="#" className="textlink">How we count</a></div>
             </div>
           </div>
         </section>
@@ -179,7 +179,7 @@ export default function Home() {
                 <p className="body">Connects fragmented African mobile money systems, enabling fast, compliant cross-border payments starting from the CEMAC region.</p>
               </div>
             </div>
-            <div className="center reveal"><Link href="/portfolio" className="pill pill-dark">See the portfolio <Arrow /></Link></div>
+            <div className="center reveal"><Link href="/portfolio" className="pill pill-dark">See the portfolio</Link></div>
           </div>
         </section>
 
@@ -207,7 +207,7 @@ export default function Home() {
 
         <PhotoBand image="bamenda-1.jpg">
           <h2 className="h-section" style={{ fontSize: "clamp(36px, 4.6vw, 56px)" }}>The next chapter is being built now.</h2>
-          <Link href="/partner" className="pill pill-light">Partner with us <Arrow /></Link>
+          <Link href="/partner" className="pill pill-light">Partner with us</Link>
         </PhotoBand>
       </main>
       <Footer />

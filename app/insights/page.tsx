@@ -3,7 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import InsightsList from "@/components/InsightsList";
-import { Arrow, Hero, SectionHead } from "@/components/ui";
+import { Hero, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Insights | Mountain Hub" };
 
@@ -40,7 +40,7 @@ export default function Insights() {
               <p className="lead">A working digital economy is not a collection of startups. It is eight interdependent structures. We set out all eight, and rate where Cameroon stands on each.</p>
               <p className="lead strong">Four of the eight are waiting for institutional actors to move.</p>
               <div className="row">
-                <a href="#" className="pill pill-orange">Read the article <Arrow /></a>
+                <a href="#" className="pill pill-orange">Read the article</a>
                 <a href="#download" className="pill pill-ghost">Download the full report</a>
               </div>
             </div>
@@ -74,7 +74,7 @@ export default function Insights() {
               <p className="eyebrow">Events</p>
               <h2 className="h-section">Where we will be</h2>
               <p className="body">Upcoming events first, then what has already happened. Around the 2026 summit, 1,008 innovators trained across all ten regions. The strongest 150 brought to Yaoundé with costs covered, briefed to close deals. All 150 entered the CITS Incubator. Three winners were accompanied to the German African Business Summit in Ghana.</p>
-              <div><Link href="/partner#route-sponsor" className="pill pill-dark">Sponsor an event <Arrow /></Link></div>
+              <div><Link href="/partner#route-sponsor" className="pill pill-dark">Sponsor an event</Link></div>
             </div>
             <div className="rows reveal-group">
               {EVENTS.map((e) => (
@@ -88,7 +88,7 @@ export default function Insights() {
                     <h3 className="h-small" style={{ fontSize: 21 }}>{e.title}</h3>
                     <p className="meta">{e.date}</p>
                     <p className="small">{e.text}</p>
-                    <a href="https://citscm.com/" className="textlink">{e.link} ↗</a>
+                    <a href="https://citscm.com/" className="textlink">{e.link}</a>
                   </div>
                 </div>
               ))}
@@ -108,7 +108,7 @@ export default function Insights() {
                 <label className="field">Organisation<input type="text" /></label>
                 <label className="field">Role<input type="text" /></label>
               </div>
-              <div><button type="button" className="pill pill-dark">Download <Arrow /></button></div>
+              <div><button type="button" className="pill pill-dark">Download</button></div>
               <p className="small">The link is also emailed, so you can find it again.</p>
             </form>
             <form className="card reveal" style={{ padding: 44, background: "var(--purple-900)", color: "#fff" }}>

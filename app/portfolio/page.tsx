@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import PortfolioGrid from "@/components/PortfolioGrid";
-import { Arrow, Hero, PhotoBand, SectionHead } from "@/components/ui";
+import { Hero, PhotoBand, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Portfolio | Mountain Hub" };
 
@@ -22,7 +22,7 @@ export default function Portfolio() {
             <h2 className="h-section reveal">What counts as <em>supported</em></h2>
             <div className="stack reveal">
               <p className="body">A company counts as supported when it has completed a Mountain Hub programme of four weeks or more, received studio or investment support, or been built inside MHTECH or a corporate studio we operate. Attending a hackathon or a summit does not count.</p>
-              <div><a href="#" className="textlink">How we count <Arrow /></a></div>
+              <div><a href="#" className="textlink">How we count</a></div>
             </div>
           </div>
         </section>
@@ -66,7 +66,7 @@ export default function Portfolio() {
           <p className="eyebrow" style={{ color: "var(--orange-soft)" }}>Beyond our portfolio</p>
           <h2 className="h-section" style={{ fontSize: "clamp(34px, 4.2vw, 52px)" }}>The whole market, mapped</h2>
           <p className="lead">Our portfolio is one part of a larger market. We built startupcameroon.cm to identify, map and curate every player building in Cameroon’s digital economy, whether we work with them or not.</p>
-          <a href="https://startupcameroon.cm/" className="pill pill-light">Visit Startup Cameroon ↗</a>
+          <a href="https://startupcameroon.cm/" className="pill pill-light">Visit Startup Cameroon</a>
         </PhotoBand>
       </main>
       <Footer />

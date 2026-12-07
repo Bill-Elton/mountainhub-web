@@ -80,8 +80,6 @@ p { margin: 0; }
 /* ---------- Pills ---------- */
 .pill { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 26px; border-radius: 999px; font-family: var(--font); font-size: 15px; font-weight: 700; text-decoration: none; border: 2px solid transparent; cursor: pointer; transition: transform .3s var(--ease), background-color .3s, color .3s, border-color .3s, box-shadow .3s; white-space: nowrap; }
 .pill:hover { transform: translateY(-2px); }
-.pill .arrow { transition: transform .3s var(--ease); }
-.pill:hover .arrow { transform: translateX(4px); }
 .pill-orange { background: var(--orange); color: #fff; }
 .pill-orange:hover { color: #fff; box-shadow: 0 10px 24px -12px rgba(255, 64, 0, .7); }
 .pill-dark { background: var(--purple-900); color: #fff; }
@@ -93,8 +91,6 @@ p { margin: 0; }
 .pill-ghost { border-color: rgba(255,255,255,.85); color: #fff; background: transparent; }
 .pill-ghost:hover { background: #fff; color: var(--purple-900); }
 .textlink { font-size: 15px; font-weight: 700; color: var(--orange-ink); text-decoration: none; display: inline-flex; gap: 8px; align-items: center; }
-.textlink:hover .arrow { transform: translateX(4px); }
-.textlink .arrow { transition: transform .3s var(--ease); }
 .on-dark .textlink, .bg-purple .textlink { color: var(--orange-soft); }
 
 /* ---------- Header ---------- */
@@ -368,3 +364,9 @@ a.card:hover, .card.lift:hover { transform: translateY(-6px); box-shadow: 0 26px
 .on-dark .card:not(.dashed) .eyebrow, .bg-purple .card:not(.dashed) .eyebrow { color: var(--orange-ink); }
 .on-dark .card:not(.dashed) .textlink, .bg-purple .card:not(.dashed) .textlink { color: var(--orange-ink); }
 .on-dark .card:not(.dashed) .source, .bg-purple .card:not(.dashed) .source { color: var(--muted); }
+
+/* footer: social links sit under the brand blurb */
+.site-footer .follow h4 { margin-bottom: 10px; }
+.site-footer .follow-links { display: flex; flex-wrap: wrap; gap: 8px 10px; }
+.site-footer .follow-links a { color: #fff; text-decoration: none; font-size: 14px; padding: 7px 14px; border: 1px solid rgba(255,255,255,.28); border-radius: 999px; transition: background-color .3s, border-color .3s; }
+.site-footer .follow-links a:hover { background: rgba(255,255,255,.1); border-color: rgba(255,255,255,.6); }

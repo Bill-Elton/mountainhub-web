@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Arrow, Photo } from "@/components/ui";
+import { Photo } from "@/components/ui";
 
 const CATS = ["All", "Market building", "Funding", "Talent", "Policy", "Mountain Hub news", "Events"];
 
@@ -29,7 +29,7 @@ export default function InsightsList() {
               <h3 className="h-small" style={{ fontSize: 21 }}>{p.title}</h3>
               <p className="small">{p.text}</p>
               <p className="meta foot">{p.date}</p>
-              <span className="textlink">Read <Arrow /></span>
+              <span className="textlink">Read</span>
             </div>
           </a>
         ))}

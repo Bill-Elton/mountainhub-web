@@ -1,7 +1,6 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Arrow } from "@/components/ui";
 
 type Company = { name: string; sector: string; region: string; year: string; text: string; status?: "Acquired" | "Closed" };
 
@@ -58,7 +57,7 @@ export default function PortfolioGrid() {
             <h3 className="h-card" style={{ fontSize: 22 }}>{c.name}</h3>
             <p className="small">{c.text}</p>
             <p className="meta foot">{c.region} · Supported {c.year}</p>
-            <a href="#" className="textlink">See the profile: {c.name} <Arrow /></a>
+            <a href="#" className="textlink">See the profile: {c.name}</a>
           </article>
         ))}
       </div>
