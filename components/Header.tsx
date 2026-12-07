@@ -37,9 +37,12 @@ export default function Header({ active }: { active?: string }) {
               {l.label}
             </Link>
           ))}
+          <a href="https://entrepreneurs.mountainhub.africa" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
+            Entrepreneurs<span className="sr-only"> (opens in a new tab)</span>
+          </a>
         </nav>
         <div className="actions">
-          <Link href="/programmes#open" className="pill pill-ghost hide-sm">Apply</Link>
+          <Link href="/apply" className="pill pill-ghost hide-sm">Apply</Link>
           <Link href="/partner" className="pill pill-orange">Partner with us</Link>
           <a href="#" className="lang hide-sm" aria-label="Français">FR</a>
           <button type="button" className="menu-btn" aria-label={open ? "Close menu" : "Open menu"}

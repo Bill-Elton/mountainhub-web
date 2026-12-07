@@ -37,7 +37,7 @@ export default function Footer() {
               <Link href="/partner#route-invest">Invest</Link>
               <Link href="/partner#route-sponsor">Book the space</Link>
               <a href="#">Become a mentor</a>
-              <Link href="/programmes#open">Apply to a programme</Link>
+              <Link href="/apply">Apply to a programme</Link>
             </div>
             <div>
               <h4>Our network</h4>
@@ -48,7 +48,7 @@ export default function Footer() {
             </div>
             <div>
               <h4>Organisation</h4>
-              <a href="mailto:hq@mountainhub.africa">Contact</a>
+              <Link href="/contact">Contact</Link>
               <a href="#">How we count</a>
               <a href="#">Press</a>
               <a href="#">Careers</a>
