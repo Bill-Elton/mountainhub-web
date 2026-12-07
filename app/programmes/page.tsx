@@ -3,7 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CameroonMap from "@/components/CameroonMap";
-import { Arrow, Hero, Photo, SectionHead } from "@/components/ui";
+import { Hero, Photo, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Programmes | Mountain Hub" };
 
@@ -59,11 +59,11 @@ export default function Programmes() {
         <nav className="subnav" aria-label="Explore programmes">
           <div className="container">
             <span><b>Explore programmes</b> · Choose an area of work</span>
-            <a href="#ecosystem"><span className="mono">01</span>Digital market development ↗</a>
-            <a href="#ventures"><span className="mono">02</span>Venture building ↗</a>
-            <a href="#talent"><span className="mono">03</span>Talent acceleration ↗</a>
-            <a href="#communities"><span className="mono">04</span>The ten communities ↗</a>
-            <a href="#open"><span className="mono">05</span>Open for applications ↗</a>
+            <a href="#ecosystem"><span className="mono">01</span>Digital market development</a>
+            <a href="#ventures"><span className="mono">02</span>Venture building</a>
+            <a href="#talent"><span className="mono">03</span>Talent acceleration</a>
+            <a href="#communities"><span className="mono">04</span>The ten communities</a>
+            <a href="#open"><span className="mono">05</span>Open for applications</a>
           </div>
         </nav>
 
@@ -77,7 +77,7 @@ export default function Programmes() {
                 <h2 className="h-section">Digital market development</h2>
                 <p className="body">A brilliant entrepreneur with a great idea, operating in a broken market, will still fail. So one of our central tasks is to build a market that works, connecting the players so that a young person anywhere in Cameroon has the tools to create, to build and to innovate their way into work.</p>
                 <p className="body">To do that we use a model of eight pillars. A working digital economy needs all eight, and Cameroon currently has none of them fully established. We publish that assessment openly.</p>
-                <div><Link href="/insights" className="pill pill-dark">Read the eight pillars <Arrow /></Link></div>
+                <div><Link href="/insights" className="pill pill-dark">Read the eight pillars</Link></div>
               </div>
             </div>
             <div className="stack" style={{ gap: 24 }}>
@@ -113,7 +113,7 @@ export default function Programmes() {
               <div className="tone"><dt className="h-small" style={{ color: "#fff" }}>The MTN Startup Studio.</dt><dd className="bottom">The first corporate venture studio in Cameroon, run with MTN Cameroon. It exists to show what a corporation can contribute to building a startup economy.</dd></div>
               <div className="tone"><dt className="h-small" style={{ color: "#fff" }}>The CITS Incubator.</dt><dd className="bottom">For the 150 innovators selected from the national bootcamp during the Cameroon International Tech Summit.</dd></div>
             </dl>
-            <div className="center reveal"><Link href="/portfolio" className="pill pill-outline">See the portfolio <Arrow /></Link></div>
+            <div className="center reveal"><Link href="/portfolio" className="pill pill-outline">See the portfolio</Link></div>
           </div>
         </section>
 
@@ -128,7 +128,7 @@ export default function Programmes() {
               <p className="body">We do this because neither government nor the corporate sector is going to create jobs for 120,000 graduates a year. So we are building an outsourcing capability at scale, working with European and North American companies, on an advantage no other African country holds in the same form: we are the only country working natively in French and English, in a timezone convenient to Europe.</p>
               <p className="body strong">We do not only train technology skills. We train everything needed to build or work in a technology company.</p>
               <div className="row">
-                <a href="#open" className="pill pill-orange">Apply to a programme <Arrow /></a>
+                <a href="#open" className="pill pill-orange">Apply to a programme</a>
                 <Link href="/partner#route-talent" className="pill pill-outline">Hire our talent</Link>
               </div>
             </div>
@@ -144,7 +144,7 @@ export default function Programmes() {
               <p className="body strong">Find the community nearest you and join it.</p>
             </SectionHead>
             <CameroonMap items={REGIONS.map((r) => ({
-              region: r, href: "#", cta: `Join – ${r} →`,
+              region: r, href: "#", cta: `Join – ${r}`,
               note: r === "Centre" ? "Next activity: Cameroon International Tech Summit, third edition, 26 October 2028, Yaoundé" : undefined,
             }))} />
             <p className="source center">Map outline: Natural Earth. Markers show each region’s capital.</p>
@@ -181,8 +181,8 @@ export default function Programmes() {
                   <p className="small" lang={p.lang}>{p.text}</p>
                   <p className="meta foot" style={{ borderTop: "1px solid var(--line)", paddingTop: 16 }}>{p.dates}</p>
                   <div className="row">
-                    <a href="#" className="pill pill-dark">Apply now <Arrow /></a>
-                    <a href="#" className="textlink">See the programme <Arrow /></a>
+                    <a href="#" className="pill pill-dark">Apply now</a>
+                    <a href="#" className="textlink">See the programme</a>
                   </div>
                 </article>
               ))}

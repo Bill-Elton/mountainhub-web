@@ -2,11 +2,11 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Tabs from "@/components/Tabs";
-import { Arrow, Hero, Photo, SectionHead } from "@/components/ui";
+import { Hero, Photo, SectionHead } from "@/components/ui";
 
 export const metadata: Metadata = { title: "Partner with us | Mountain Hub" };
 
-const Talk = () => <div><a href="mailto:partnerships@mountainhub.africa" className="pill pill-dark">Start a conversation <Arrow /></a></div>;
+const Talk = () => <div><a href="mailto:partnerships@mountainhub.africa" className="pill pill-dark">Start a conversation</a></div>;
 
 export default function Partner() {
   return (
@@ -43,7 +43,7 @@ export default function Partner() {
                     <p className="small strong">For companies in Europe, North America and across Africa.</p>
                     <p className="body">Cameroon is the only African country working natively in French and English, in a timezone that overlaps a full European working day. We train and place technology talent and we build delivery teams.</p>
                     <p className="body">Explore the capability, team models and how we work with employers on the dedicated talent page.</p>
-                    <div><a href="#" className="pill pill-dark">See what we offer <Arrow /></a></div>
+                    <div><a href="#" className="pill pill-dark">See what we offer</a></div>
                   </div>
                   <Photo src="talent.jpg" className="r-43" />
                 </>),
@@ -96,13 +96,13 @@ export default function Partner() {
               <p className="eyebrow">Partnership pack</p>
               <h2 className="h-card" style={{ fontSize: 30 }}>Our full partnership pack</h2>
               <p className="body">Our full partnership pack covers programmes, delivery capability, results, governance and the partnership models available.</p>
-              <div className="foot"><a href="#" className="pill pill-orange">Download the pack <Arrow /></a></div>
+              <div className="foot"><a href="#" className="pill pill-orange">Download the pack</a></div>
             </div>
             <div className="card dashed" style={{ padding: 48 }}>
               <p className="eyebrow" style={{ color: "var(--orange-soft)" }}>Prefer to talk first?</p>
               <h2 className="h-card" style={{ fontSize: 30, color: "#fff" }}>Get in touch</h2>
               <p className="body" style={{ color: "rgba(255,255,255,.86)" }}><b style={{ color: "#fff" }}>Partnership Director, Mountain Hub Executive Team.</b><br /><a href="mailto:partnerships@mountainhub.africa" style={{ color: "var(--orange-soft)" }}>partnerships@mountainhub.africa</a>, +237 682 37 72 37 (WhatsApp and direct).</p>
-              <div className="foot"><a href="mailto:partnerships@mountainhub.africa" className="pill pill-light">Contact Mountain Hub <Arrow /></a></div>
+              <div className="foot"><a href="mailto:partnerships@mountainhub.africa" className="pill pill-light">Contact Mountain Hub</a></div>
             </div>
           </div>
         </section>

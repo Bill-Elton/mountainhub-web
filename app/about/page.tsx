@@ -3,7 +3,7 @@ import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import CameroonMap from "@/components/CameroonMap";
-import { Arrow, Hero, Photo, SectionHead, img } from "@/components/ui";
+import { Hero, Photo, SectionHead, img } from "@/components/ui";
 
 export const metadata: Metadata = { title: "About | Mountain Hub" };
 
@@ -62,13 +62,13 @@ export default function About() {
         <nav className="subnav" aria-label="Discover the organisation">
           <div className="container">
             <span><b>Discover the organisation</b> · Our story, people and network</span>
-            <a href="#story"><span className="mono">01</span>The story ↗</a>
-            <a href="#where"><span className="mono">02</span>Where we work ↗</a>
-            <a href="#network"><span className="mono">03</span>The network ↗</a>
-            <a href="#team"><span className="mono">04</span>Team ↗</a>
-            <a href="#partners"><span className="mono">05</span>Partners ↗</a>
-            <a href="#governance"><span className="mono">06</span>Governance ↗</a>
-            <a href="#faq"><span className="mono">07</span>FAQ ↗</a>
+            <a href="#story"><span className="mono">01</span>The story</a>
+            <a href="#where"><span className="mono">02</span>Where we work</a>
+            <a href="#network"><span className="mono">03</span>The network</a>
+            <a href="#team"><span className="mono">04</span>Team</a>
+            <a href="#partners"><span className="mono">05</span>Partners</a>
+            <a href="#governance"><span className="mono">06</span>Governance</a>
+            <a href="#faq"><span className="mono">07</span>FAQ</a>
           </div>
         </nav>
 
@@ -102,20 +102,20 @@ export default function About() {
                 <span className="tag dark">Head office</span>
                 <h3 className="h-card" style={{ fontSize: 30 }}>Buea</h3>
                 <p className="small">PO Box 138, Buea, Cameroon<br />+237 682 37 72 37, telephone and WhatsApp<br />Space to hire and desks for coworking</p>
-                <div className="foot"><a href="#" className="textlink">Open in maps ↗</a></div>
+                <div className="foot"><a href="#" className="textlink">Open in maps</a></div>
               </div>
               <div className="card lift">
                 <span className="tag">Hub</span>
                 <h3 className="h-card" style={{ fontSize: 30 }}>Yaoundé</h3>
                 <p className="small">Nouvelle Route Bastos, adjacent to the World Bank office, Enovation Factory, Yaoundé, Cameroon<br />+237 682 37 72 37, telephone and WhatsApp</p>
-                <div className="foot"><a href="#" className="textlink">Open in maps ↗</a></div>
+                <div className="foot"><a href="#" className="textlink">Open in maps</a></div>
               </div>
             </div>
             <div className="stack" style={{ gap: 24 }}>
               <p className="eyebrow center reveal">Ten regions</p>
               <CameroonMap hq={["South-West", "Centre"]} items={Object.keys(CITIES).map((r) => ({ region: r }))} />
             </div>
-            <div className="center reveal"><Link href="/programmes#communities" className="pill pill-dark">See the communities <Arrow /></Link></div>
+            <div className="center reveal"><Link href="/programmes#communities" className="pill pill-dark">See the communities</Link></div>
           </div>
         </section>
 
@@ -131,7 +131,7 @@ export default function About() {
                   <span className="mono" style={{ fontSize: 11, color: n.dev ? "#f0a860" : "var(--muted)" }}>{n.tag.toUpperCase()}</span>
                   <h3 className="h-small" style={n.dev ? { color: "#fff" } : undefined}>{n.name}</h3>
                   <p className="small" style={n.dev ? { color: "rgba(255,255,255,.82)" } : undefined}>{n.text}</p>
-                  {n.link && <a href={n.link[1]} className="textlink foot" style={n.dev ? { color: "var(--orange-soft)" } : undefined}>{n.link[0]} ↗</a>}
+                  {n.link && <a href={n.link[1]} className="textlink foot" style={n.dev ? { color: "var(--orange-soft)" } : undefined}>{n.link[0]}</a>}
                 </div>
               ))}
             </div>
@@ -200,7 +200,7 @@ export default function About() {
               <p className="body">Registered as Mountain Hub. Founded in 2020, operating from Buea and Yaoundé, Cameroon. [Registration number, legal form and country of registration to supply.]</p>
               <p className="body">Mountain Hub is grant and partnership funded. [Board or governance structure to supply.]</p>
               <p className="body">We count our results against the DCED Standard for Results Measurement, with metric definitions aligned to IRIS+, and we publish the method in full.</p>
-              <div><a href="#" className="pill pill-outline">How we count <Arrow /></a></div>
+              <div><a href="#" className="pill pill-outline">How we count</a></div>
             </div>
           </div>
         </section>

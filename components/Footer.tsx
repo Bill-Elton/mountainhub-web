@@ -11,7 +11,14 @@ export default function Footer() {
             <p className="small" style={{ color: "rgba(255,255,255,.82)", maxWidth: 340 }}>
               Building the companies, the skills and the market of Cameroon&apos;s digital economy.
             </p>
-            <a href="mailto:hq@mountainhub.africa" className="pill pill-light">Contact <span className="arrow" aria-hidden="true">→</span></a>
+            <div className="follow">
+              <h4>Follow</h4>
+              <div className="follow-links">
+                <a href="https://www.linkedin.com/company/mountainhub">LinkedIn</a>
+                <a href="https://www.facebook.com/mountainhubb">Facebook</a>
+                <a href="https://www.instagram.com/mountainhubb">Instagram</a>
+              </div>
+            </div>
           </div>
           <div className="cols">
             <div>
@@ -34,10 +41,10 @@ export default function Footer() {
             </div>
             <div>
               <h4>Our network</h4>
-              <a href="https://startupcameroon.cm/">Startup Cameroon<small>startupcameroon.cm ↗</small></a>
-              <a href="https://citscm.com/">Cameroon International Tech Summit<small>citscm.com ↗</small></a>
-              <a href="https://mocu.digital/">MOCU<small>mocu.digital ↗</small></a>
-              <a href="https://manangels.org/">Manangels<small>manangels.org ↗</small></a>
+              <a href="https://startupcameroon.cm/">Startup Cameroon<small>startupcameroon.cm</small></a>
+              <a href="https://citscm.com/">Cameroon International Tech Summit<small>citscm.com</small></a>
+              <a href="https://mocu.digital/">MOCU<small>mocu.digital</small></a>
+              <a href="https://manangels.org/">Manangels<small>manangels.org</small></a>
             </div>
             <div>
               <h4>Organisation</h4>
@@ -47,12 +54,6 @@ export default function Footer() {
               <a href="#">Careers</a>
               <a href="#">Privacy</a>
               <a href="#">Terms</a>
-            </div>
-            <div>
-              <h4>Follow</h4>
-              <a href="https://www.linkedin.com/company/mountainhub">LinkedIn ↗</a>
-              <a href="https://www.facebook.com/mountainhubb">Facebook ↗</a>
-              <a href="https://www.instagram.com/mountainhubb">Instagram ↗</a>
             </div>
           </div>
         </div>

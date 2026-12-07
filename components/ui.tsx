@@ -3,10 +3,6 @@ import { withBase } from "@/lib/base";
 
 export const img = (name: string) => withBase(`/images/${name}`);
 
-export function Arrow() {
-  return <span className="arrow" aria-hidden="true">→</span>;
-}
-
 export function Photo({ src, alt = "", className = "", style }: { src: string; alt?: string; className?: string; style?: React.CSSProperties }) {
   return (
     <div className={`photo ${className}`} style={style}>
