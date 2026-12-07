@@ -58,7 +58,7 @@ export default function Partner() {
                     <p className="body"><b className="strong">What we can set up:</b> a corporate venture studio, an innovation programme, a procurement pipeline into vetted young companies, or a challenge run across our ten regional communities.</p>
                     <Talk />
                   </div>
-                  <Photo src="bamenda-3.jpg" className="r-43" />
+                  <Photo src="far-north-team.jpg" className="r-43" />
                 </>),
               },
               {
@@ -83,7 +83,7 @@ export default function Partner() {
                     <p className="body strong">Portfolio companies have raised $1 million between ten of them over five years.</p>
                     <Talk />
                   </div>
-                  <Photo src="bertoua-1.jpg" className="r-43" />
+                  <Photo src="west-tables.jpg" className="r-43" />
                 </>),
               },
             ]} />

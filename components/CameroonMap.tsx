@@ -5,8 +5,8 @@ import { REGIONS } from "@/lib/regions";
 import { img } from "@/components/ui";
 
 const PHOTOS: Record<string, string> = {
-  Centre: "yaounde-2.jpg", East: "bertoua-1.jpg", Littoral: "portfolio-hero.jpg",
-  "North-West": "bamenda-1.jpg", South: "sangmelima.jpg", "South-West": "venture.jpg",
+  Centre: "yaounde-2.jpg", East: "bertoua-1.jpg", West: "programmes-hero.jpg",
+  "North-West": "bamenda-1.jpg", South: "sangmelima.jpg", "Far North": "far-north.jpg",
 };
 
 export type RegionInfo = { region: string; note?: string; href?: string; cta?: string };

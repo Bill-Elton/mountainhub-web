@@ -33,15 +33,13 @@ const OPEN = [
 ];
 
 const GALLERY: [string, string, string][] = [
-  ["bamenda-1.jpg", "A speaker addressing participants seated at round tables at an innovation bootcamp", "r-43"],
-  ["bertoua-1.jpg", "Four young people looking at a laptop screen together during a workshop", "r-tall"],
-  ["bamenda-2.jpg", "A presenter speaking to a hall full of seated participants at an innovation bootcamp", "r-sq"],
-  ["bertoua-2.jpg", "A participant speaking to a group of young people working on laptops at a training session", "r-43"],
-  ["bertoua-3.jpg", "A facilitator helping participants at a table during the Bertoua innovation bootcamp", "r-sq"],
-  ["bamenda-3.jpg", "Participants listening to a presentation beside a Mountain Hub banner at an innovation bootcamp", "r-tall"],
-  ["sangmelima.jpg", "A speaker addressing seated participants in a hall at a technology workshop", "r-43"],
-  ["yaounde-2.jpg", "Participants working together at tables with laptops during an innovation event", "r-sq"],
-  ["far-north.jpg", "A training session in a hall with participants seated at tables", "r-43"],
+  ["programmes-hero.jpg", "A participant speaking with a microphone to a hall of young people seated at long tables during the Bafoussam innovation bootcamp", "r-43"],
+  ["far-north.jpg", "A participant taking notes at a table during the Maroua innovation bootcamp", "r-tall"],
+  ["west-registration.jpg", "Participants signing in at the registration table on the first morning of a bootcamp", "r-sq"],
+  ["far-north-lunch.jpg", "Participants and facilitators talking over lunch at an outdoor table in Maroua", "r-43"],
+  ["west-tables.jpg", "Participants seated around tables with laptops and water bottles during a bootcamp session", "r-sq"],
+  ["far-north-team.jpg", "Five participants standing together in front of the partner wall at the Maroua innovation bootcamp", "r-tall"],
+  ["talent.jpg", "Four participants working together over a table during a group exercise in Maroua", "r-43"],
   ["summit-room.jpg", "A participant presenting to the room at a community innovation bootcamp", "r-43"],
 ];
 
@@ -50,7 +48,7 @@ export default function Programmes() {
     <>
       <Header active="Programmes" />
       <main id="main">
-        <Hero image="bamenda-1.jpg">
+        <Hero image="programmes-hero.jpg">
           <p className="eyebrow">Programmes</p>
           <h1 className="display">What we run</h1>
           <p className="lead">Three lines of work, in all ten regions of Cameroon. We build the market, we build the companies, and we build the people who will staff them.</p>
@@ -71,7 +69,7 @@ export default function Programmes() {
         <section id="ecosystem" className="section">
           <div className="container stack-lg" style={{ gap: 64 }}>
             <div className="overlap">
-              <Photo src="digital-market.jpg" className="reveal" alt="Participants working on a laptop together at a Cameroon International Tech Summit session" />
+              <Photo src="digital-market.jpg" className="reveal" alt="Young participants seated around long tables, listening to a session at the Bafoussam innovation bootcamp" />
               <div className="card-float reveal">
                 <p className="eyebrow">Line one</p>
                 <h2 className="h-section">Digital market development</h2>
@@ -100,7 +98,7 @@ export default function Programmes() {
         <section id="ventures" className="section bg-sunk">
           <div className="container stack-lg" style={{ gap: 56 }}>
             <div className="overlap flip">
-              <Photo src="venture.jpg" className="reveal" alt="A facilitator presenting to participants at the Buea Innovation Bootcamp" />
+              <Photo src="venture.jpg" className="reveal" alt="A founder pitching to a judge at the Bafoussam innovation bootcamp" />
               <div className="card-float reveal">
                 <p className="eyebrow">Line two</p>
                 <h2 className="h-section">Venture support and venture building</h2>
@@ -132,7 +130,7 @@ export default function Programmes() {
                 <Link href="/partner#route-talent" className="pill pill-outline">Hire our talent</Link>
               </div>
             </div>
-            <Photo src="talent.jpg" className="r-tall reveal" alt="Participants at laptops during a session at the Douala Innovation Bootcamp" />
+            <Photo src="talent.jpg" className="r-tall reveal" alt="Four participants working together over a table during a group exercise in Maroua" />
           </div>
         </section>
 

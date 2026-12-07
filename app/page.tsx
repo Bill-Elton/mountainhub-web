@@ -36,7 +36,7 @@ export default function Home() {
     <>
       <Header />
       <main id="main">
-        <Hero align="center" slides={["home-hero.jpg", "summit-hall.jpg", "venture.jpg", "bamenda-3.jpg", "digital-market.jpg"]}>
+        <Hero align="center" slides={["home-hero.jpg", "summit-hall.jpg", "venture.jpg", "talent.jpg", "digital-market.jpg"]}>
           <p className="eyebrow">Cameroon’s digital economy</p>
           <h1 className="display">120,000 graduates yearly. <em>Fewer than 5% find formal jobs.</em></h1>
           <p className="lead">Every year Cameroon’s universities produce around 120,000 graduates. Between 2 and 5 percent enter formal employment in their first year. Across the economy, 86.6 percent of all jobs are informal.</p>
@@ -112,7 +112,7 @@ export default function Home() {
               <p className="body">We do not run a coworking space with a logo on the door. We build the structures a market needs in order to produce companies: the capital, the convening, the talent and the companies themselves.</p>
               <div><Link href="/about" className="pill pill-light">More about Mountain Hub</Link></div>
             </div>
-            <Photo src="home-about.jpg" className="r-tall reveal" alt="Organisers of the Cameroon International Tech Summit together on stage" />
+            <Photo src="home-about.jpg" className="r-tall reveal" alt="A participant speaking with a microphone to the room at the Bafoussam innovation bootcamp" />
           </div>
         </section>
 
@@ -205,7 +205,7 @@ export default function Home() {
           </div>
         </section>
 
-        <PhotoBand image="bamenda-1.jpg">
+        <PhotoBand image="west-tables.jpg">
           <h2 className="h-section" style={{ fontSize: "clamp(36px, 4.6vw, 56px)" }}>The next chapter is being built now.</h2>
           <Link href="/partner" className="pill pill-light">Partner with us</Link>
         </PhotoBand>

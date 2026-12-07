@@ -78,7 +78,7 @@ export default function About() {
             <div className="stack reveal">
               <p className="eyebrow">The story</p>
               <h2 className="h-section">Why we exist</h2>
-              <Photo src="bertoua-2.jpg" className="r-43" alt="Three participants talking in front of a presentation screen at an innovation bootcamp" style={{ marginTop: 12 }} />
+              <Photo src="west-registration.jpg" className="r-43" alt="Participants signing in at the registration table on the first morning of a bootcamp" style={{ marginTop: 12 }} />
             </div>
             <div className="stack reveal">
               <p className="lead">Around 120,000 graduates leave Cameroonian universities each year. Government, the largest single employer, can take about 3 percent. Every other formal employer takes a small fraction more. The rest are left to find their own way.</p>
@@ -184,7 +184,7 @@ export default function About() {
             <div className="cards reveal-group">
               <Photo src="summit-expo.jpg" className="r-tall" alt="Two participants talking at an exhibition at the Cameroon International Tech Summit" />
               <Photo src="summit-room.jpg" className="r-tall" alt="Participants seated in a meeting room at a technology event" />
-              <Photo src="sangmelima.jpg" className="r-tall" alt="Young participants at a table during a regional innovation week" />
+              <Photo src="far-north.jpg" className="r-tall" alt="A participant taking notes at a table during the Maroua innovation bootcamp" />
             </div>
           </div>
         </section>
