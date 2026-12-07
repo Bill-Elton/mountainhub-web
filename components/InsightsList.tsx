@@ -6,7 +6,7 @@ import { Photo } from "@/components/ui";
 const CATS = ["All", "Market building", "Funding", "Talent", "Policy", "Mountain Hub news", "Events"];
 
 const POSTS = [
-  { cat: "Market building", title: "Call for Applications IYBA WE4A", text: "Women lead Green Acceleration Program", date: "2 November 2026 · 1 min read", img: "bertoua-3.jpg" },
+  { cat: "Market building", title: "Call for Applications IYBA WE4A", text: "Women lead Green Acceleration Program", date: "2 November 2026 · 1 min read", img: "far-north-team.jpg" },
   { cat: "Mountain Hub news", title: "Can Technology Make Driving Safer? How Yango Is Using Data to Tackle Reckless Driving in Cameroon", text: "What if technology could tell when a driver is repeatedly driving unsafely before that behaviour becomes a serious incident.", date: "28 October 2026 · 4 min read", img: "summit-expo.jpg" },
   { cat: "Market building", title: "The Eight Pillars", text: "A model of what a working digital economy requires, and a rating of where Cameroon stands on each of its eight structural pillars.", date: "1 October 2026 · 25 min read", img: "summit-room.jpg" },
 ];
