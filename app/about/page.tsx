@@ -16,11 +16,11 @@ const NETWORK = [
 ];
 
 const TEAM = [
-  ["Ayuk Etta", "Chief Executive", "Over ten years in fintech and venture building. President of the Cameroon Fintech Association.", "AE"],
-  ["Berlinda Esoh", "Chief Operating Officer", "Over eight years in product development operations and product ownership.", "BE"],
-  ["Mirabel Tieseh", "Chief Financial Officer", "Over eight years in finance and accounting.", "MT"],
-  ["Martin Elong", "Innovation, Research and Development", "Over ten years.", "ME"],
-  ["Bill-Elton Ndoh", "User Experience Research", "Over five years.", "BN"],
+  ["Ayuk Etta", "Chief Executive", "Over ten years in fintech and venture building. President of the Cameroon Fintech Association.", "AE", "team-ayuk-etta.jpg"],
+  ["Berlinda Esoh", "Chief Operating Officer", "Over eight years in product development operations and product ownership.", "BE", "team-berlinda-esoh.jpg"],
+  ["Mirabel Tieseh", "Chief Financial Officer", "Over eight years in finance and accounting.", "MT", "team-mirabel-tieseh.jpg"],
+  ["Martin Elonge", "Innovation, Research and Development", "Over ten years.", "ME", "team-martin-elonge.jpg"],
+  ["Bill-Elton Ndoh", "User Experience Research", "Over five years.", "BN", "team-bill-elton-ndoh.jpg"],
 ];
 
 const PARTNERS: [string, [string, string][]][] = [
@@ -146,12 +146,16 @@ export default function About() {
               <p className="body">The leadership team across Mountain Hub and MHTECH, our venture studio.</p>
             </SectionHead>
             <div className="cards five reveal-group">
-              {TEAM.map(([name, role, bio, ini], i) => (
-                <div key={name} className="card grey lift center" style={{ padding: 28 }}>
-                  <span className="avatar" aria-hidden="true" style={{ width: 96, height: 96, fontSize: 26, background: ["var(--purple-500)", "var(--purple-600)", "var(--purple-700)", "var(--purple-900)", "var(--orange-ink)"][i] }}>{ini}</span>
-                  <h3 className="h-small">{name}</h3>
-                  <p className="eyebrow" style={{ letterSpacing: ".06em" }}>{role}</p>
-                  <p className="small">{bio}</p>
+              {TEAM.map(([name, role, bio, , photo]) => (
+                <div key={name} className="team-card">
+                  <div className="team-photo">
+                    <img src={img(photo)} alt={`Portrait of ${name}`} loading="lazy" />
+                  </div>
+                  <div className="team-body">
+                    <h3 className="h-small">{name}</h3>
+                    <p className="eyebrow" style={{ letterSpacing: ".06em" }}>{role}</p>
+                    <p className="small">{bio}</p>
+                  </div>
                 </div>
               ))}
             </div>
