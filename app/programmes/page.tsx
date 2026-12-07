@@ -181,7 +181,7 @@ export default function Programmes() {
                   <p className="small" lang={p.lang}>{p.text}</p>
                   <p className="meta foot" style={{ borderTop: "1px solid var(--line)", paddingTop: 16 }}>{p.dates}</p>
                   <div className="row">
-                    <a href="#" className="pill pill-dark">Apply now</a>
+                    <Link href="/apply" className="pill pill-dark">Apply now</Link>
                     <a href="#" className="textlink">See the programme</a>
                   </div>
                 </article>
