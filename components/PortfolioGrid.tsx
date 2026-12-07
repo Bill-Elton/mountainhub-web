@@ -33,15 +33,15 @@ export default function PortfolioGrid() {
 
   return (
     <div className="stack-lg" style={{ gap: 28 }}>
-      <form className="selects card grey" style={{ padding: 24 }} onSubmit={(e) => e.preventDefault()}>
+      <form className="selects card grey filter-panel" onSubmit={(e) => e.preventDefault()}>
         <label className="field">Sector<select value={f.sector} onChange={set("sector")}><option value="">All sectors</option>{SECTORS.map((s) => <option key={s}>{s}</option>)}</select></label>
         <label className="field">Region<select value={f.region} onChange={set("region")}><option value="">All regions</option>{REGIONS.map((s) => <option key={s}>{s}</option>)}</select></label>
         <label className="field">Stage<select value={f.stage} onChange={set("stage")}><option value="">All stages</option>{STAGES.map((s) => <option key={s}>{s}</option>)}</select></label>
         <label className="field">Year supported<select value={f.year} onChange={set("year")}><option value="">All years</option>{YEARS.map((s) => <option key={s}>{s}</option>)}</select></label>
         <label className="field">Programme<select value={f.programme} onChange={set("programme")}><option value="">All programmes</option></select></label>
-        <div className="row" style={{ gap: 6 }}>
+        <div className="filter-actions">
           <button type="submit" className="pill pill-dark">Show companies</button>
-          <button type="button" className="pill" style={{ color: "var(--orange-ink)", padding: "0 12px" }}
+          <button type="button" className="clear-btn"
             onClick={() => setF({ sector: "", region: "", stage: "", year: "", programme: "" })}>Clear all</button>
         </div>
       </form>
