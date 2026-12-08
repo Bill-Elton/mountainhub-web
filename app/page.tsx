@@ -45,7 +45,7 @@ export default function Home() {
             <Link href="/partner" className="pill pill-orange">Partner with us</Link>
             <Link href="/programmes" className="pill pill-ghost">See our programmes</Link>
           </div>
-          <p className="source" style={{ maxWidth: 560 }}>Figures compiled from MINESUP and the National Institute of Statistics of Cameroon (EESI3, 2022). Full sourcing on our <a href="#">methodology page</a>.</p>
+          <p className="source" style={{ maxWidth: 560 }}>Figures compiled from MINESUP and the National Institute of Statistics of Cameroon (EESI3, 2022). Full sourcing on our <Link href="/methodology">methodology page</Link>.</p>
         </Hero>
 
         {/* Statement + the model, as tabbed paths */}

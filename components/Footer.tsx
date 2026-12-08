@@ -49,9 +49,9 @@ export default function Footer() {
             <div>
               <h4>Organisation</h4>
               <Link href="/contact">Contact</Link>
-              <a href="#">How we count</a>
+              <Link href="/methodology">How we count</Link>
               <a href="#">Press</a>
-              <a href="#">Careers</a>
+              <Link href="/contact#careers">Careers</Link>
               <a href="#">Privacy</a>
               <a href="#">Terms</a>
             </div>
