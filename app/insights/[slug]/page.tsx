@@ -15,7 +15,8 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const a = ARTICLES.find((x) => x.slug === (await params).slug);
+  const { slug } = await params;
+  const a = ARTICLES.find((x) => x.slug === slug);
   return { title: a ? `${a.title} | Insights | Mountain Hub` : "Insights | Mountain Hub", description: a?.standfirst };
 }
 

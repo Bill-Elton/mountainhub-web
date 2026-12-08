@@ -142,7 +142,7 @@ export default function Programmes() {
               <p className="body strong">Find the community nearest you and join it.</p>
             </SectionHead>
             <CameroonMap items={REGIONS.map((r) => ({
-              region: r, href: "#", cta: `Join – ${r}`,
+              region: r, href: "https://entrepreneurs.mountainhub.africa/", cta: `Join – ${r}`,
               note: r === "Centre" ? "Next activity: Cameroon International Tech Summit, third edition, 26 October 2028, Yaoundé" : undefined,
             }))} />
             <p className="source center">Map outline: Natural Earth. Markers show each region’s capital.</p>

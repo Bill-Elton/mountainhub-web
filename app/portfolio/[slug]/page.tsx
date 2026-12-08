@@ -13,7 +13,8 @@ export function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const c = COMPANIES.find((x) => x.slug === (await params).slug);
+  const { slug } = await params;
+  const c = COMPANIES.find((x) => x.slug === slug);
   return { title: c ? `${c.name} | Portfolio | Mountain Hub` : "Portfolio | Mountain Hub" };
 }
 

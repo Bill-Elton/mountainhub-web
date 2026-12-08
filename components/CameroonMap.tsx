@@ -34,7 +34,7 @@ export default function CameroonMap({ items, hq = ["South-West"] }: { items: Reg
           const photo = PHOTOS[it.region];
           const Tag = it.href ? "a" : "div";
           return (
-            <Tag key={it.region} {...(it.href ? { href: it.href } : {})} className={`region${on === it.region ? " on" : ""}`}
+            <Tag key={it.region} {...(it.href ? { href: it.href, ...(it.href.startsWith("http") ? { target: "_blank", rel: "noopener noreferrer" } : {}) } : {})} className={`region${on === it.region ? " on" : ""}`}
               onMouseEnter={() => setOn(it.region)} onMouseLeave={() => setOn(null)}>
               <span className="thumb" style={photo ? { backgroundImage: `url(${img(photo)})` } : undefined}>
                 {!photo && String(i + 1).padStart(2, "0")}
@@ -43,7 +43,7 @@ export default function CameroonMap({ items, hq = ["South-West"] }: { items: Reg
                 <b>{it.region}</b>
                 <span>{r.city}</span>
                 {it.note && <span style={{ display: "block", marginTop: 4, fontSize: 12, lineHeight: 1.45 }}>{it.note}</span>}
-                {it.cta && <span className="join" style={{ display: "block", marginTop: 4 }}>{it.cta}</span>}
+                {it.cta && <span className="join" style={{ display: "block", marginTop: 4 }}>{it.cta}{it.href?.startsWith("http") && <span className="sr-only"> (opens in a new tab)</span>}</span>}
               </span>
             </Tag>
           );
