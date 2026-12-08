@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -43,7 +44,7 @@ export default function Partner() {
                     <p className="small strong">For companies in Europe, North America and across Africa.</p>
                     <p className="body">Cameroon is the only African country working natively in French and English, in a timezone that overlaps a full European working day. We train and place technology talent and we build delivery teams.</p>
                     <p className="body">Explore the capability, team models and how we work with employers on the dedicated talent page.</p>
-                    <div><a href="#" className="pill pill-dark">See what we offer</a></div>
+                    <div><Link href="/partner/talent" className="pill pill-dark">See what we offer</Link></div>
                   </div>
                   <Photo src="talent.jpg" className="r-43" />
                 </>),

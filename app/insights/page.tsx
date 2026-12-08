@@ -40,7 +40,7 @@ export default function Insights() {
               <p className="lead">A working digital economy is not a collection of startups. It is eight interdependent structures. We set out all eight, and rate where Cameroon stands on each.</p>
               <p className="lead strong">Four of the eight are waiting for institutional actors to move.</p>
               <div className="row">
-                <a href="#" className="pill pill-orange">Read the article</a>
+                <Link href="/insights/eight-pillars" className="pill pill-orange">Read the article</Link>
                 <a href="#download" className="pill pill-ghost">Download the full report</a>
               </div>
             </div>

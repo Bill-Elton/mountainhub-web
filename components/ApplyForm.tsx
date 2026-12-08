@@ -12,6 +12,12 @@ const PROGRAMMES: [string, boolean][] = [
   ["MTN Startup Studio Cohort 04", true],
   ["AIMS Commercialization Lab", true],
 ];
+const SLUGS: Record<string, string> = {
+  "mhtech-internship": "MHTech Internship",
+  "design-bootcamp": "Design Bootcamp",
+  "greensmeapplication": "Call for Applications IYBA WE4A",
+  "national-innovation-bootcamp": "National Innovation Bootcamp",
+};
 const HEARD = ["Social media", "Friend or colleague", "A Mountain Hub event", "A partner organisation", "An internet search", "Other"];
 const STEPS = ["You", "What you are building", "Programme"];
 
@@ -39,6 +45,11 @@ export default function ApplyForm() {
         if (Date.now() - saved.t < TTL) { setData(saved.data || {}); setStep(saved.step || 1); }
         else localStorage.removeItem(KEY);
       }
+    } catch {}
+    try {
+      const want = new URLSearchParams(window.location.search).get("programme");
+      const match = want && SLUGS[want];
+      if (match) setData((d) => ({ ...d, programme: match }));
     } catch {}
     loaded.current = true;
   }, []);

@@ -11,22 +11,22 @@ const REGIONS = ["Adamawa", "Centre", "East", "Far North", "Littoral", "North", 
 
 const OPEN = [
   {
-    n: 1, region: "South-West", title: "MHTech Internship",
+    n: 1, region: "South-West", title: "MHTech Internship", slug: "mhtech-internship",
     text: "The MHTECHIN internship program is a 3-to-6-month structured training and live-project opportunity designed to bridge academic study with real-world software engineering and IT consulting. Interns work alongside experienced teams on business applications, cloud infrastructure, and digital transformation projects.",
     dates: "Next intake: 15 November 2026 · Applications close: 29 November 2026",
   },
   {
-    n: 2, region: "Littoral, North-West, South-West", title: "Design Bootcamp", lang: "fr",
+    n: 2, region: "Littoral, North-West, South-West", title: "Design Bootcamp", slug: "design-bootcamp", lang: "fr",
     text: "Le programme de stage MHTECHIN est une opportunité structurée de formation et de projets concrets d'une durée de 3 à 6 mois, conçue pour faire le pont entre les études académiques et le monde réel du génie logiciel et du conseil en informatique. Les stagiaires travaillent aux côtés d'équipes expérimentées sur des applications d'entreprise, des infrastructures cloud et des projets de transformation numérique.",
     dates: "Next intake: 1 December 2026 · Applications close: 30 December 2026",
   },
   {
-    n: 3, region: "North-West, South-West", title: "Call for Applications IYBA WE4A",
+    n: 3, region: "North-West, South-West", title: "Call for Applications IYBA WE4A", slug: "greensmeapplication",
     text: "Key Areas: Sustainable Agriculture & Agro-Processing – Renewable Energy – Circular Economy & Waste Management (incl. Biomass) – Eco-Construction – Blue Economy & Aquaculture – Eco-Transport & Logistics – Eco-Tourism",
     dates: "Next intake: 16 November 2026 · Applications close: 26 November 2026",
   },
   {
-    n: 4, region: "All ten regions", title: "National Innovation Bootcamp",
+    n: 4, region: "All ten regions", title: "National Innovation Bootcamp", slug: "national-innovation-bootcamp",
     text: "The 150 strongest innovators from the ten regional bootcamps, brought to Yaoundé with costs covered and briefed to close deals at the summit.",
     dates: "Next intake: 1 January 2027 · Applications close: 3 March 2027",
   },
@@ -142,7 +142,7 @@ export default function Programmes() {
               <p className="body strong">Find the community nearest you and join it.</p>
             </SectionHead>
             <CameroonMap items={REGIONS.map((r) => ({
-              region: r, href: "#", cta: `Join – ${r}`,
+              region: r, href: "https://entrepreneurs.mountainhub.africa/", cta: `Join – ${r}`,
               note: r === "Centre" ? "Next activity: Cameroon International Tech Summit, third edition, 26 October 2028, Yaoundé" : undefined,
             }))} />
             <p className="source center">Map outline: Natural Earth. Markers show each region’s capital.</p>
@@ -179,8 +179,8 @@ export default function Programmes() {
                   <p className="small" lang={p.lang}>{p.text}</p>
                   <p className="meta foot" style={{ borderTop: "1px solid var(--line)", paddingTop: 16 }}>{p.dates}</p>
                   <div className="row">
-                    <Link href="/apply" className="pill pill-dark">Apply now</Link>
-                    <a href="#" className="textlink">See the programme</a>
+                    <Link href={`/apply?programme=${p.slug}`} className="pill pill-dark">Apply now</Link>
+                    <Link href={`/programmes/${p.slug}`} className="textlink">See the programme</Link>
                   </div>
                 </article>
               ))}

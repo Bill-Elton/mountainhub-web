@@ -15,12 +15,14 @@ export function Photo({ src, alt = "", className = "", style }: { src: string; a
 export function Hero({ image, slides, align = "left", children }: { image?: string; slides?: string[]; align?: "left" | "center"; children: ReactNode }) {
   const home = align === "center";
   return (
-    <section className={`hero ${home ? "hero-home" : "hero-page left"}`}>
-      <div className="media" aria-hidden="true">
-        {slides
-          ? slides.map((s, i) => <div key={s} className="slide" style={{ backgroundImage: `url(${img(s)})`, ["--i" as string]: i }} />)
-          : <div className="still" style={{ backgroundImage: `url(${img(image!)})` }} />}
-      </div>
+    <section className={`hero ${home ? "hero-home" : "hero-page left"}${!image && !slides ? " plain" : ""}`}>
+      {(image || slides) && (
+        <div className="media" aria-hidden="true">
+          {slides
+            ? slides.map((s, i) => <div key={s} className="slide" style={{ backgroundImage: `url(${img(s)})`, ["--i" as string]: i }} />)
+            : <div className="still" style={{ backgroundImage: `url(${img(image!)})` }} />}
+        </div>
+      )}
       <div className="container">
         <div className="inner rise">{children}</div>
       </div>
@@ -46,5 +48,18 @@ export function SectionHead({ eyebrow, title, children, center = true }: { eyebr
       <h2 className="h-section">{title}</h2>
       {children}
     </div>
+  );
+}
+
+/** Breadcrumb trail shown at the top of detail pages. */
+export function Crumbs({ items }: { items: [string, string?][] }) {
+  return (
+    <nav aria-label="Breadcrumb" className="crumbs">
+      <ol>
+        {items.map(([label, href], i) => (
+          <li key={label}>{href ? <a href={withBase(href)}>{label}</a> : <span aria-current="page">{label}</span>}{i < items.length - 1 && <span aria-hidden="true" className="sep">/</span>}</li>
+        ))}
+      </ol>
+    </nav>
   );
 }

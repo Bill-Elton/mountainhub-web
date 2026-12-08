@@ -141,7 +141,7 @@ export default function Home() {
               <p><b>1</b> Net additional full-time equivalent roles inside those companies, evidenced against payroll or contract records. A full-time equivalent is 240 days of work. Unpaid interns and volunteers are excluded.</p>
               <p><b>2</b> People we trained who entered paid digital, technology or technology-adjacent work within twelve months of completing a programme, verified against a contract, an offer letter or a platform earnings record. People already working in technology when they joined us are counted separately as upskilled.</p>
               <p>Measured through five-year follow-up with programme alumni, on a sample, with a 75 percent response rate.</p>
-              <div style={{ marginTop: 6 }}><a href="#" className="textlink">How we count</a></div>
+              <div style={{ marginTop: 6 }}><Link href="/methodology" className="textlink">How we count</Link></div>
             </div>
           </div>
         </section>

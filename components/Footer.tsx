@@ -32,11 +32,11 @@ export default function Footer() {
             <div>
               <h4>Work with us</h4>
               <Link href="/partner">Partner with us</Link>
-              <Link href="/partner#route-talent">Hire our talent</Link>
+              <Link href="/partner/talent">Hire our talent</Link>
               <Link href="/partner#route-sponsor">Sponsor CITS</Link>
               <Link href="/partner#route-invest">Invest</Link>
               <Link href="/partner#route-sponsor">Book the space</Link>
-              <a href="#">Become a mentor</a>
+              <Link href="/contact">Become a mentor</Link>
               <Link href="/apply">Apply to a programme</Link>
             </div>
             <div>
@@ -52,8 +52,8 @@ export default function Footer() {
               <Link href="/methodology">How we count</Link>
               <a href="#">Press</a>
               <Link href="/contact#careers">Careers</Link>
-              <a href="#">Privacy</a>
-              <a href="#">Terms</a>
+              <Link href="/privacy">Privacy</Link>
+              <Link href="/terms">Terms</Link>
             </div>
           </div>
         </div>

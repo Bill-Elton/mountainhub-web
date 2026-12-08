@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
@@ -22,7 +23,7 @@ export default function Portfolio() {
             <h2 className="h-section reveal">What counts as <em>supported</em></h2>
             <div className="stack reveal">
               <p className="body">A company counts as supported when it has completed a Mountain Hub programme of four weeks or more, received studio or investment support, or been built inside MHTECH or a corporate studio we operate. Attending a hackathon or a summit does not count.</p>
-              <div><a href="#" className="textlink">How we count</a></div>
+              <div><Link href="/methodology" className="textlink">How we count</Link></div>
             </div>
           </div>
         </section>

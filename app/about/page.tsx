@@ -102,13 +102,13 @@ export default function About() {
                 <span className="tag dark">Head office</span>
                 <h3 className="h-card" style={{ fontSize: 30 }}>Buea</h3>
                 <p className="small">PO Box 138, Buea, Cameroon<br />+237 682 37 72 37, telephone and WhatsApp<br />Space to hire and desks for coworking</p>
-                <div className="foot"><a href="#" className="textlink">Open in maps</a></div>
+                <div className="foot"><a href="https://www.google.com/maps/search/?api=1&query=PO%20Box%20138%2C%20Buea%2C%20Cameroon" target="_blank" rel="noopener noreferrer" className="textlink">Open in maps<span className="sr-only"> (opens in a new tab)</span></a></div>
               </div>
               <div className="card lift">
                 <span className="tag">Hub</span>
                 <h3 className="h-card" style={{ fontSize: 30 }}>Yaoundé</h3>
                 <p className="small">Nouvelle Route Bastos, adjacent to the World Bank office, Enovation Factory, Yaoundé, Cameroon<br />+237 682 37 72 37, telephone and WhatsApp</p>
-                <div className="foot"><a href="#" className="textlink">Open in maps</a></div>
+                <div className="foot"><a href="https://www.google.com/maps/search/?api=1&query=Nouvelle%20Route%20Bastos%2C%20Enovation%20Factory%2C%20Yaound%C3%A9%2C%20Cameroon" target="_blank" rel="noopener noreferrer" className="textlink">Open in maps<span className="sr-only"> (opens in a new tab)</span></a></div>
               </div>
             </div>
             <div className="stack" style={{ gap: 24 }}>
@@ -204,7 +204,7 @@ export default function About() {
               <p className="body">Registered as Mountain Hub. Founded in 2020, operating from Buea and Yaoundé, Cameroon. [Registration number, legal form and country of registration to supply.]</p>
               <p className="body">Mountain Hub is grant and partnership funded. [Board or governance structure to supply.]</p>
               <p className="body">We count our results against the DCED Standard for Results Measurement, with metric definitions aligned to IRIS+, and we publish the method in full.</p>
-              <div><a href="#" className="pill pill-outline">How we count</a></div>
+              <div><Link href="/methodology" className="pill pill-outline">How we count</Link></div>
             </div>
           </div>
         </section>
