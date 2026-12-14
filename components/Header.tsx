@@ -1,8 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { withBase } from "@/lib/base";
+
+const ENTREPRENEURS = [
+  { label: "Founders Hub", href: "https://entrepreneurs.mountainhub.africa/" },
+  { label: "Startup Cameroon", href: "https://startupcameroon.cm/" },
+];
 
 const LINKS = [
   { label: "Programmes", href: "/programmes" },
@@ -15,6 +20,18 @@ const LINKS = [
 export default function Header({ active }: { active?: string }) {
   const [solid, setSolid] = useState(false);
   const [open, setOpen] = useState(false);
+  const [drop, setDrop] = useState(false);
+  const dropRef = useRef<HTMLDivElement>(null);
+
+  // Close the Entrepreneurs menu on outside click or Escape.
+  useEffect(() => {
+    if (!drop) return;
+    const onDown = (e: MouseEvent) => { if (!dropRef.current?.contains(e.target as Node)) setDrop(false); };
+    const onKey = (e: KeyboardEvent) => { if (e.key === "Escape") setDrop(false); };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => { document.removeEventListener("mousedown", onDown); document.removeEventListener("keydown", onKey); };
+  }, [drop]);
 
   useEffect(() => {
     const onScroll = () => setSolid(window.scrollY > 24);
@@ -37,9 +54,23 @@ export default function Header({ active }: { active?: string }) {
               {l.label}
             </Link>
           ))}
-          <a href="https://entrepreneurs.mountainhub.africa" target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>
-            Entrepreneurs<span className="sr-only"> (opens in a new tab)</span>
-          </a>
+          <div className={`nav-drop${drop ? " is-open" : ""}`} ref={dropRef}
+            onMouseEnter={() => setDrop(true)} onMouseLeave={() => setDrop(false)}>
+            <button type="button" className="nav-drop-btn" aria-expanded={drop} aria-controls="entrepreneurs-menu"
+              onClick={() => setDrop(!drop)}>
+              Entrepreneurs
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d="M2.5 4.5L6 8l3.5-3.5" /></svg>
+            </button>
+            <ul className="nav-drop-menu" id="entrepreneurs-menu">
+              {ENTREPRENEURS.map((e) => (
+                <li key={e.href}>
+                  <a href={e.href} target="_blank" rel="noopener noreferrer" onClick={() => { setDrop(false); setOpen(false); }}>
+                    {e.label}<span className="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </nav>
         <div className="actions">
           <Link href="/apply" className="pill pill-ghost hide-sm">Apply</Link>
