@@ -537,3 +537,8 @@ a.card:hover, .card.lift:hover { transform: translateY(-6px); box-shadow: 0 26px
   .legal-toc, .article-side { position: static; max-height: none; }
   .prose { font-size: 17px; }
 }
+
+/* footer address */
+.footer-address { font-style: normal; font-size: 14px; line-height: 1.8; color: rgba(255,255,255,.72); }
+.footer-address b { color: #fff; font-size: 15px; }
+.footer-address a { color: #fff; }

@@ -76,17 +76,13 @@ export default function Footer() {
         </form>
 
         <div className="bottom">
-          <p>
-            <b style={{ color: "#fff" }}>Mountain Hub. Buea and Yaoundé, Cameroon.</b><br />
-            PO Box 138, Buea<br />
-            Nouvelle Route Bastos, adjacent to the World Bank office, Enovation Factory, Yaoundé<br />
-            +237 682 37 72 37, telephone and WhatsApp · <a href="mailto:hq@mountainhub.africa">hq@mountainhub.africa</a>
-          </p>
-          <p className="mono" style={{ alignSelf: "flex-end", fontSize: 12 }}>
-            EN | <a href="#">FR</a><br />
-            Mountain Hub | M042217285152W<br />
-            © 2026 Mountain Hub. All rights reserved.
-          </p>
+          <address className="footer-address">
+            <b>Mountain Hub</b><br />
+            Buea: Great Soppo, PO Box 138<br />
+            Yaounde: Nouvelle Route Bastos, Enovation Factory<br />
+            Phone and Whatsapp: <a href="tel:+237682377237">+237 682 37 72 37</a><br />
+            Email: <a href="mailto:hq@mountainhub.africa">hq@mountainhub.africa</a>
+          </address>
         </div>
       </div>
     </footer>
